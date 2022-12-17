@@ -7,13 +7,13 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Zhe Wang"
+title                    : "WENG Yiwei"
 title_separator          : "-"
-name                     : &name "Zhe (Walter) Wang"
-description              : &description "Assistant Professor, Department of Civil and Environmental Engineering, Hong Kong University of Science and Technology"
+name                     : &name "WENG Yiwei"
+description              : &description "Assistant Professor, Department of Building and Real Estate, The Hong Kong Polytechnic University"
 url                      : https://walterzwang.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "WalterZWang/walterzwang.github.io"
+repository               : "wengyiwei/wengyiwei.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
@@ -80,14 +80,14 @@ analytics:
 
 # Site Author
 author:
-  name             : "Zhe (Walter) Wang"
+  name             : "WENG Yiwei"
   avatar           : "zhewang.jpg"
-  bio              : "Assistant Professor, Department of Civil and Environmental Engineering, Hong Kong University of Science and Technology"
+  bio              : "Assistant Professor, Department of Building and Real Estate, The Hong Kong Polytechnic University"
   location         : "Hong Kong SAR"
   employer         :
-  googlescholar    : "https://scholar.google.com/citations?user=xN_oFzsAAAAJ&hl=en"
-  email            : "cezhewang@ust.hk"
-  researchgate     : "https://www.researchgate.net/profile/Zhe-Wang-150"
+  googlescholar    : "https://scholar.google.com/citations?user=4o64KyoAAAAJ&hl=en"
+  email            : "yiwei.weng@polyu.edu.hk"
+  researchgate     : "https://www.researchgate.net/"
   uri              :
   bitbucket        :
   codepen          :
@@ -95,14 +95,14 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "WalterZWang"
+  github           : "wengyiwei"
   google_plus      :
   keybase          :
   instagram        :
   impactstory      : 
   lastfm           :
-  linkedin         : "zhe-walter-wang-7711b5a3"
-  orcid            : "https://orcid.org/0000-0002-2231-1606"
+  linkedin         : "https://www.linkedin.com/in/yiwei-weng-%E7%BF%81%E6%AF%85%E4%BC%9F-5bb7aab1/"
+  orcid            : "https://orcid.org/my-orcid?orcid=0000-0001-5637-1415"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
