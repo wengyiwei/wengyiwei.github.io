@@ -1,207 +1,1402 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-JRNSZWK6PK"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yiwei WENG · PolyU Digital Construction Group</title>
+<meta name="description" content="Digital Construction Group led by Prof. Yiwei WENG, Department of Construction Management and Intelligence, The Hong Kong Polytechnic University. 3D concrete printing, construction robotics, AI and sustainable construction materials.">
+<meta property="og:title" content="PolyU Digital Construction Group · Prof. Yiwei WENG">
+<meta property="og:description" content="3D concrete printing, construction robotics, AI-driven design and sustainable materials at The Hong Kong Polytechnic University.">
+<meta property="og:image" content="assets/img/profile.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#14202e; --ink-2:#3d4a5a; --muted:#6b7684;
+  --bg:#f6f5f2; --card:#ffffff; --line:#e3e1db;
+  --accent:#a6192e; --accent-soft:#f6e7e9; --navy:#0f2a44;
+  --radius:14px; --max:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.2}
+h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-bottom:.4rem}
+.eyebrow{font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:.6rem}
+.lead{color:var(--ink-2);max-width:720px}
+section{padding:88px 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:40px;flex-wrap:wrap}
+.more{font-size:.92rem;font-weight:600;color:var(--accent);text-decoration:none;white-space:nowrap}
+.more:hover{text-decoration:underline}
 
-      gtag('config', 'G-JRNSZWK6PK');
-    </script>
+/* nav */
+header{position:sticky;top:0;z-index:50;background:rgba(246,245,242,.88);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-weight:700;text-decoration:none;font-size:.98rem;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+.brand-mark{width:28px;height:28px;border-radius:7px;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:700}
+.nav ul{display:flex;gap:4px;list-style:none}
+.nav ul a{display:block;padding:8px 12px;border-radius:8px;text-decoration:none;font-size:.9rem;font-weight:500;color:var(--ink-2)}
+.nav ul a:hover{background:#ebe9e3;color:var(--ink)}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:6px 10px;font:inherit;cursor:pointer}
 
-    <meta charset="utf-8">
-    <title>Home - PolyU Digital Construction Group</title>
-    <link rel="stylesheet" href="css/main.css">
-    <link rel="stylesheet" href="css/academicons.css">
-    <link rel="stylesheet" href="css/swiper-bundle.min.css"/>
+/* hero */
+.hero{padding:72px 0 80px}
+.hero-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,5vw,3.6rem);letter-spacing:-.015em;margin-bottom:18px}
+.hero h1 span{color:var(--accent)}
+.hero .role{font-size:1.05rem;color:var(--ink-2);margin-bottom:22px}
+.hero .role strong{color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
+.tag{font-size:.82rem;font-weight:500;padding:6px 12px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink-2)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;font-weight:600;font-size:.92rem;text-decoration:none;border:1px solid var(--line);background:#fff;transition:.15s}
+.btn:hover{border-color:var(--ink-2)}
+.btn.primary{background:var(--navy);color:#fff;border-color:var(--navy)}
+.btn.primary:hover{background:#163a5e}
+.portrait{position:relative}
+.portrait img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:22px;box-shadow:0 24px 60px -24px rgba(15,42,68,.45)}
+.portrait .badge{position:absolute;left:-18px;bottom:24px;background:#fff;border-radius:12px;padding:12px 16px;box-shadow:0 10px 30px -10px rgba(0,0,0,.25);font-size:.85rem;max-width:230px}
+.portrait .badge b{display:block;color:var(--accent);font-size:1rem}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:64px}
+.stat{background:#fff;padding:22px 24px}
+.stat b{display:block;font-family:"Source Serif 4",serif;font-size:1.9rem;color:var(--navy);line-height:1.1}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:48px}
+.about-grid p{color:var(--ink-2);margin-bottom:14px}
+.facts{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.facts h3{font-size:1.05rem;margin-bottom:10px;font-family:Inter,sans-serif;font-weight:600}
+.facts ul{list-style:none;margin-bottom:20px}
+.facts li{font-size:.9rem;color:var(--ink-2);padding:5px 0;border-bottom:1px dashed var(--line)}
+.facts li:last-child{border-bottom:0}
+
+/* research */
+.research{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.rcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.2s}
+.rcard:hover{transform:translateY(-3px);box-shadow:0 18px 40px -22px rgba(15,42,68,.35)}
+.rcard .img{aspect-ratio:16/8;background:#eceae5;overflow:hidden}
+.rcard .img img{width:100%;height:100%;object-fit:cover}
+.rcard .body{padding:24px 26px 26px}
+.rcard .num{font-size:.75rem;font-weight:700;color:var(--accent);letter-spacing:.1em}
+.rcard h3{font-size:1.3rem;margin:6px 0 10px}
+.rcard p{color:var(--ink-2);font-size:.94rem;margin-bottom:12px}
+.rcard ul{padding-left:18px;color:var(--ink-2);font-size:.88rem}
+.rcard li{margin:3px 0}
+
+/* pubs */
+.pubs{list-style:none;counter-reset:p}
+.pub{display:grid;grid-template-columns:72px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.pub:first-child{border-top:1px solid var(--line)}
+.pub .yr{font-family:"Source Serif 4",serif;font-size:1.25rem;color:var(--muted)}
+.pub .t{font-weight:600;font-size:1.02rem;margin-bottom:4px}
+.pub .t a{text-decoration:none}
+.pub .t a:hover{color:var(--accent)}
+.pub .a{font-size:.88rem;color:var(--ink-2)}
+.pub .a b{color:var(--ink)}
+.pub .j{font-size:.86rem;color:var(--accent);font-style:italic;margin-top:2px}
+.ip{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+.ip div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;font-size:.88rem;color:var(--ink-2)}
+.ip b{display:block;color:var(--ink);font-size:.95rem;margin-bottom:4px}
+
+/* team */
+.prose-team p{display:contents}
+.team{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:22px}
+.member{text-align:center}
+.member img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:14px;background:#e9e7e1;margin-bottom:10px;filter:grayscale(15%)}
+.member b{display:block;font-size:.93rem}
+.member span{font-size:.8rem;color:var(--muted)}
+.subhead{font-family:Inter,sans-serif;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:36px 0 16px}
+.subhead:first-of-type{margin-top:0}
+.alumni{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.alumni div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:.88rem}
+.alumni b{display:block}
+.alumni span{color:var(--ink-2)}
+
+/* lab */
+.lab{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px}
+.equip{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.equip .img{aspect-ratio:4/3;background:#fff;display:grid;place-items:center;padding:12px;border-bottom:1px solid var(--line)}
+.equip img{max-height:100%;object-fit:contain}
+.equip p{padding:12px 14px;font-size:.85rem;color:var(--ink-2)}
+.equip p b{color:var(--ink);display:block;font-size:.9rem}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:48px}
+.timeline{list-style:none;border-left:2px solid var(--line);padding-left:22px}
+.timeline li{position:relative;padding-bottom:20px}
+.timeline li::before{content:"";position:absolute;left:-29px;top:7px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid var(--accent)}
+.timeline time{font-size:.78rem;font-weight:600;color:var(--accent);letter-spacing:.04em}
+.timeline p{font-size:.93rem;color:var(--ink-2)}
+.honors{display:flex;flex-direction:column;gap:12px}
+.honor{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px}
+.honor img{width:84px;height:64px;object-fit:cover;border-radius:8px;flex:none}
+.honor p{font-size:.88rem;color:var(--ink-2)}
+.honor p b{color:var(--ink);display:block;font-size:.92rem}
+.press{margin-top:24px;font-size:.88rem;color:var(--ink-2)}
+.press b{color:var(--ink)}
+
+/* join */
+.join{background:var(--navy);color:#fff;border-radius:22px;padding:52px;display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.join h2{color:#fff}
+.join p{color:#c8d3df}
+.join .eyebrow{color:#f2a3ae}
+.join .btns .btn{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+.join .btns .btn:hover{border-color:#fff}
+.join .btns .btn.primary{background:#fff;color:var(--navy);border-color:#fff}
+
+/* footer */
+footer{padding:56px 0 40px;font-size:.9rem;color:var(--ink-2)}
+.foot{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px;padding-bottom:32px;border-bottom:1px solid var(--line)}
+footer h4{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+footer ul{list-style:none}
+footer li{padding:3px 0}
+footer a{text-decoration:none}
+footer a:hover{color:var(--accent)}
+.copy{padding-top:22px;font-size:.82rem;color:var(--muted)}
+
+@media (max-width:900px){
+  .hero-grid,.about-grid,.news-grid,.join,.foot{grid-template-columns:1fr}
+  .portrait{max-width:380px}
+  .research,.ip{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .nav ul{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;flex-direction:column;padding:12px 24px;border-bottom:1px solid var(--line)}
+  .nav ul.open{display:flex}
+  .menu-btn{display:block}
+  section{padding:64px 0}
+  .join{padding:36px 28px}
+}
+
+/* views */
+.view{padding:56px 0 88px}
+.vhead{margin-bottom:28px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.vhead h1{font-size:clamp(1.9rem,3.6vw,2.7rem)}
+.prose{max-width:960px;color:var(--ink-2);font-size:.97rem}
+.prose h2{font-size:1.5rem;color:var(--ink);margin:40px 0 14px;padding-top:6px}
+.prose h2:first-child{margin-top:0}
+.prose h3{font-size:1.12rem;color:var(--ink);margin:6px 0 12px;font-family:Inter,sans-serif;font-weight:600;line-height:1.4}
+.prose h4{color:var(--ink);margin:18px 0 8px}
+.prose p{margin:10px 0}
+.prose ul,.prose ol{padding-left:22px;margin:8px 0}
+.prose li{margin:7px 0}
+.prose a{color:var(--navy);text-decoration:underline;text-decoration-color:#b9c4d0;text-underline-offset:2px;overflow-wrap:anywhere}
+.prose a:hover{color:var(--accent);text-decoration-color:var(--accent)}
+.prose strong,.prose b{color:var(--ink)}
+.prose img{display:inline-block;max-width:100%;height:auto;border-radius:10px;margin:8px 4px;vertical-align:top;background:#fff}
+.prose video{width:100%;max-width:820px;border-radius:12px;margin:10px 0;background:#000;display:block}
+.prose table{border-collapse:collapse;width:100%;margin:10px 0}
+.prose td{vertical-align:top;padding:6px}
+.prose table td img{max-height:none}
+/* research: each item a card */
+.prose-research>ul{list-style:none;padding:0}
+.prose-research>ul>li{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;margin:0 0 18px}
+.prose-research td{width:50%}
+.prose-research h3 a{color:var(--ink);text-decoration:none}
+.prose-research h3 a:hover{color:var(--accent)}
+.prose-research p{text-align:center}
+/* lab */
+.prose-lab ul{list-style:none;padding:0}
+.prose-lab li{font-weight:600;color:var(--ink);margin-top:28px;padding-top:18px;border-top:1px solid var(--line)}
+.prose-lab li:first-child{border-top:0;margin-top:0}
+.prose-lab p{text-align:center}
+.prose-lab img{max-height:360px;width:auto}
+/* team */
+.prose-team p{display:contents}
+.prose-team table.team_member{display:inline-block;width:calc(50% - 12px);vertical-align:top;margin:0 8px 16px 0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.prose-team table.team_member tr{display:flex;gap:16px;padding:16px;align-items:flex-start}
+.prose-team table.team_member td{padding:0;font-size:.88rem;line-height:1.55}
+.prose-team td.team_photo{flex:none;width:110px}
+.prose-team td.team_photo img{width:110px;height:130px;object-fit:cover;margin:0;border-radius:10px}
+.prose-team table.team_member a{text-decoration:none;color:var(--ink)}
+.prose-team table.team_member strong{font-size:.98rem}
+/* news */
+.prose-news img{max-height:340px;width:auto}
+.prose-news li{padding-bottom:6px}
+/* publications */
+.prose-publications li,.prose-publications p{line-height:1.6}
+.prose-publications ol>li,.prose-publications ul>li{margin:10px 0}
+.pubsearch{position:sticky;top:72px;z-index:5;background:var(--bg);padding:10px 0 14px;margin-bottom:8px}
+.pubsearch input{width:100%;max-width:520px;font:inherit;font-size:16px;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.pubsearch input:focus{outline:2px solid var(--navy);outline-offset:1px}
+.pubsearch span{font-size:.85rem;color:var(--muted);margin-left:10px}
+.nav ul a.on{background:var(--ink);color:#fff}
+
+/* ===== structured views ===== */
+.struct{max-width:1100px}
+.vlead{color:var(--ink-2);margin:-6px 0 18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.chip{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.88rem;font-weight:500;color:var(--ink-2);text-decoration:none;cursor:pointer}
+.chip span{font-size:.75rem;color:var(--muted);background:var(--bg);border-radius:999px;padding:1px 8px}
+.chip:hover{border-color:var(--ink-2);color:var(--ink)}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chip.on span{background:rgba(255,255,255,.18);color:#fff}
+.cat{font-size:1.55rem;margin:48px 0 18px;display:flex;align-items:baseline;gap:12px}
+.cat::after{content:"";flex:1;height:1px;background:var(--line)}
+.ph{display:block;border:0;padding:0;background:#fff;cursor:zoom-in;border-radius:10px;overflow:hidden;width:100%}
+.ph img{width:100%;height:100%;object-fit:contain;transition:transform .25s}
+.ph:hover img{transform:scale(1.02)}
+.ph:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+/* research */
+.proj-list{display:grid;gap:20px}
+.proj{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:grid;gap:16px}
+.proj-h{display:flex;justify-content:space-between;gap:20px;align-items:flex-start}
+.proj h3{font-family:Inter,sans-serif;font-size:1.08rem;font-weight:600;line-height:1.45;color:var(--ink)}
+.metas{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.metas:empty{display:none}
+.tag-s{font-size:.75rem;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--bg);color:var(--ink-2)}
+.tag-s.v{background:var(--accent-soft);color:var(--accent)}
+.paper{flex:none;font-size:.86rem;font-weight:600;color:var(--navy);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:8px 14px;white-space:nowrap}
+.paper:hover{border-color:var(--navy)}
+.vids{display:grid;gap:12px}
+.vids.n2{grid-template-columns:1fr 1fr}
+.vids video{width:100%;aspect-ratio:16/9;background:#0b1622;border-radius:10px;display:block;object-fit:contain}
+.gal{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.gal .ph{height:240px;border:1px solid var(--line)}
+.gal.n1 .ph{height:auto;max-height:440px}
+.gal.n1 .ph img{max-height:440px}
+.proj.has-v{grid-template-columns:1.25fr 1fr;align-items:start}
+.proj.has-v .proj-h{grid-column:1/-1}
+.proj.has-v .gal{grid-template-columns:1fr}
+.proj.has-v .gal .ph{height:auto;max-height:300px}
+.proj.has-v .gal .ph img{max-height:300px}
+.proj.has-v .vids.n2{grid-template-columns:1fr}
+.proj.vo{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);align-items:start;gap:24px}
+.proj.vo .proj-h{flex-direction:column;gap:14px}
+@media (max-width:900px){.proj.vo{grid-template-columns:1fr}}
+/* facilities */
+.eq-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.eq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.eq-img{display:grid;gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
+.eq-img.n2{grid-template-columns:1fr 1fr}
+.eq-img .ph{border-radius:0;height:210px;padding:14px}
+.eq-b{padding:16px 18px 18px}
+.eq h3{font-family:Inter,sans-serif;font-size:1rem;font-weight:600;color:var(--ink);line-height:1.35}
+.eq ul{list-style:none;margin-top:8px;display:grid;gap:4px}
+.eq li{font-size:.85rem;color:var(--ink-2);padding-left:14px;position:relative}
+.eq li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:2px;background:var(--accent)}
+/* news */
+.chips.top{position:sticky;top:64px;z-index:5;background:var(--bg);padding:10px 0;margin-bottom:0}
+.nsec{scroll-margin-top:130px;padding:0 0 8px}
+.small{font-size:.85rem;color:var(--muted);margin-top:10px}
+.open-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.open-c{background:var(--navy);color:#dfe7f0;border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:10px}
+.open-c b{color:#fff;font-size:1.1rem;font-family:"Source Serif 4",serif}
+.open-c p{font-size:.88rem;flex:1}
+.open-c .btn{align-self:flex-start;background:#fff;color:var(--navy);border-color:#fff}
+.hon-g{align-items:start;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.hon{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.hon-img{display:grid;grid-auto-flow:column;gap:1px;background:var(--line)}
+.hon-img .ph{border-radius:0;height:200px}
+.hon-img .ph img{object-fit:cover}
+.hon.noimg{background:var(--accent-soft);border-color:#ecd0d4}
+.hon-b{padding:16px 18px}
+.yr-b{display:inline-block;font-size:.75rem;font-weight:700;color:var(--accent);letter-spacing:.04em;margin-bottom:6px}
+.hon-b p{font-size:.92rem;color:var(--ink)}
+.press-l{list-style:none;border-top:1px solid var(--line)}
+.press-l li{display:grid;grid-template-columns:72px 1fr;gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
+.py{font-family:"Source Serif 4",serif;font-size:1.15rem;color:var(--muted)}
+.pt{font-weight:600;color:var(--ink)}
+.pt a{color:var(--ink);text-decoration:none}
+.pt a:hover{color:var(--accent)}
+.ps{font-size:.86rem;color:var(--muted)}
+.chips.yrs{margin-bottom:6px}
+.yr-h{font-size:1.3rem;margin:30px 0 12px;color:var(--navy)}
+.tl{list-style:none;border-left:2px solid var(--line);margin-left:6px}
+.ev{display:grid;grid-template-columns:120px 1fr;gap:18px;padding:0 0 26px 22px;position:relative}
+.ev::before{content:"";box-sizing:border-box;position:absolute;left:-9px;top:4px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--accent)}
+.ev-d{font-size:.8rem;font-weight:700;color:var(--accent);padding-top:3px;letter-spacing:.02em}
+.ev-t{font-weight:600;color:var(--ink);line-height:1.5}
+.ev-more{font-size:.9rem;color:var(--ink-2);margin-top:6px}
+.ev-more a{color:var(--navy)}
+.ev .gal,.ev .vids{margin-top:12px}
+.ev .gal{grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr))}
+.ev .gal .ph{height:170px}
+.ev .gal .ph img{object-fit:cover}
+.ev .gal.n1{grid-template-columns:minmax(0,480px)}
+.ev .gal.n1 .ph{height:270px}
+.ev .vids{max-width:640px}
+@media (max-width:900px){
+ .proj.has-v{grid-template-columns:1fr}
+ .open-g{grid-template-columns:1fr}
+ .vids.n2{grid-template-columns:1fr}
+ .proj-h{flex-direction:column;gap:10px}
+ .ev{grid-template-columns:1fr;gap:4px}
+ .press-l li{grid-template-columns:52px 1fr;gap:12px}
+ .gal .ph{height:200px}
+ .chips.top{top:64px;overflow-x:auto;flex-wrap:nowrap}
+ .chips.top .chip{flex:none}
+}
+
+
+/* about */
+.ab-hero{display:grid;grid-template-columns:280px minmax(0,1fr);gap:40px;align-items:start}
+.ab-photo{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:18px;box-shadow:0 20px 50px -24px rgba(15,42,68,.45)}
+.ab-role{font-weight:600;color:var(--navy);margin-bottom:14px;line-height:1.5}
+.ab-bio p{color:var(--ink-2);margin-bottom:12px;max-width:70ch}
+.ab-mail{font-size:.9rem;color:var(--muted);margin:6px 0 16px}
+.ab-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin:36px 0 22px}
+.ab-stats div{background:#fff;padding:18px 20px}
+.ab-stats b{display:block;font-family:"Source Serif 4",serif;font-size:1.8rem;color:var(--navy);line-height:1.1}
+.ab-stats span{font-size:.84rem;color:var(--muted)}
+.ab-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.sub{font-family:Inter,sans-serif;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:26px 0 12px}
+.ab-2 .sub:first-child{margin-top:0}
+.edu{list-style:none;border-left:2px solid var(--line);margin-left:6px}
+.edu li{display:grid;grid-template-columns:56px 1fr;gap:14px;padding:0 0 18px 20px;position:relative}
+.edu li::before{content:"";box-sizing:border-box;position:absolute;left:-9px;top:4px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--navy)}
+.ey{font-family:"Source Serif 4",serif;font-size:1.1rem;color:var(--accent)}
+.edu b{display:block;color:var(--ink)}
+.edu span{font-size:.9rem;color:var(--ink-2)}
+.a4g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.a4{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center}
+.a4 span{grid-row:span 2;width:44px;height:44px;border-radius:10px;background:var(--accent);color:#fff;display:grid;place-items:center;font-family:"Source Serif 4",serif;font-size:1.4rem;font-weight:600}
+.a4 b{color:var(--ink);font-size:.95rem;line-height:1.3}
+.a4 small{color:var(--muted);font-size:.78rem}
+.courses{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.course{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.course span{display:inline-block;font-size:.75rem;font-weight:700;color:var(--navy);background:#e8eef5;border-radius:6px;padding:2px 8px;margin-bottom:6px}
+.course b{display:block;color:var(--ink);font-size:.93rem;font-weight:600;line-height:1.4}
+.pills{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.pills li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.86rem;color:var(--ink-2)}
+.ebg{display:grid;gap:12px}
+.ebc{background:var(--navy);border-radius:12px;padding:16px 18px;color:#fff}
+.ebc span{font-size:.78rem;color:#9fb3c8;font-weight:600}
+.ebc b{display:block;font-family:"Source Serif 4",serif;font-size:1.15rem;font-weight:600}
+.gel{list-style:none}
+.gel li{display:grid;grid-template-columns:52px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:.9rem;color:var(--ink-2)}
+.gel li:first-child{border-top:1px solid var(--line)}
+.gy{font-weight:700;color:var(--accent);font-size:.85rem}
+.roles{list-style:none}
+.roles .ry{margin:18px 0 6px}
+.roles .ry:first-child{margin-top:0}
+.roles .ry span{font-family:"Source Serif 4",serif;font-size:1.2rem;color:var(--navy);font-weight:600}
+.rr{display:grid;grid-template-columns:200px 1fr;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);align-items:start}
+.rb{display:inline-block;font-size:.76rem;font-weight:700;border-radius:6px;padding:3px 9px;background:#eceae5;color:var(--ink-2);justify-self:start;line-height:1.5}
+.rb a{color:inherit;text-decoration:none}
+.rb.k{background:var(--accent);color:#fff}
+.rb.i{background:var(--accent-soft);color:var(--accent)}
+.rb.c{background:#e8eef5;color:var(--navy)}
+.rb.o{background:var(--navy);color:#fff}
+.rt{font-size:.92rem;color:var(--ink-2)}
+.legend{display:flex;gap:8px;margin:-6px 0 12px}
+.meml{list-style:none}
+.meml li{padding:9px 0 9px 16px;border-bottom:1px solid var(--line);font-size:.9rem;color:var(--ink-2);position:relative}
+.meml li::before{content:"";position:absolute;left:0;top:1.05em;width:6px;height:6px;border-radius:2px;background:var(--accent)}
+.jrs{display:flex;flex-wrap:wrap;gap:8px}
+.jr{background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:.85rem;color:var(--ink-2)}
+@media (max-width:900px){.ab-hero{grid-template-columns:1fr}.ab-photo{max-width:260px}.ab-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ab-2{grid-template-columns:1fr}.rr{grid-template-columns:1fr;gap:4px}}
+
+
+/* restored homepage */
+.wel-grid{display:grid;grid-template-columns:300px minmax(0,1fr);gap:48px;align-items:center}
+.wel-logo{width:100%;border-radius:20px;background:#fff;border:1px solid var(--line)}
+.wel-word{height:64px;width:auto;margin-bottom:8px;mix-blend-mode:multiply}
+.welcome h2{font-size:clamp(1.8rem,3.4vw,2.5rem);color:var(--navy);margin-bottom:14px}
+.wel-sub{font-family:Inter,sans-serif;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.wel-areas{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.wel-areas li{background:var(--navy);color:#fff;border-radius:10px;padding:10px 16px;font-weight:600;font-size:.92rem}
+.car{margin-top:48px}
+.car-track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 2px 10px;scrollbar-width:none}
+.car-track::-webkit-scrollbar{display:none}
+.car-track:focus-visible{outline:2px solid var(--navy);outline-offset:4px;border-radius:12px}
+.sl{flex:0 0 clamp(240px,30%,360px);scroll-snap-align:start;min-width:0}
+.sl .ph{aspect-ratio:1/1;border:1px solid var(--line);border-radius:16px;background:#fff}
+.sl .ph img{object-fit:cover}
+.car-ctl{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:14px}
+.car-b{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:1.5rem;line-height:1;cursor:pointer;color:var(--ink)}
+.car-b:hover{border-color:var(--ink-2)}
+.car-dots{display:flex;gap:8px}
+.car-dots button{width:10px;height:10px;border-radius:50%;border:0;background:#cfccc4;padding:0;cursor:pointer}
+.car-dots button.on{background:var(--accent);width:26px;border-radius:999px}
+.contact{padding:24px 0 88px}
+.ct-grid{display:grid;grid-template-columns:1fr 1.2fr 2fr;gap:16px;margin-top:20px}
+.ct{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
+.ct span{display:block;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.ct b{font-weight:600;color:var(--ink);font-size:.98rem;overflow-wrap:anywhere}
+.ct a{color:var(--navy);text-decoration:none}
+@media (max-width:900px){.wel-grid{grid-template-columns:1fr;gap:24px}.wel-logo{max-width:260px}.ct-grid{grid-template-columns:1fr}.sl{flex-basis:78%}}
+
+.aw-ic{width:84px;height:64px;flex:none;border-radius:8px;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:1.6rem}
+.award-new{border-color:var(--accent)}
+.ct-map{margin-top:16px;max-width:360px}
+/* overlay */
+.ov{position:fixed;inset:0;background:rgba(10,18,28,.86);z-index:100;display:none;align-items:flex-start;justify-content:center;overflow:auto;padding:56px 16px}
+.ov.open{display:flex}
+.ov .box{max-width:1000px;width:100%}
+.ov img{width:100%;height:auto;border-radius:8px;margin-bottom:14px;background:#fff}
+.ov button{position:fixed;top:14px;right:18px;background:#fff;border:0;border-radius:999px;width:44px;height:44px;font-size:1.3rem;cursor:pointer}
+@media (max-width:900px){.prose-team table.team_member{width:100%;margin-right:0}.prose-research td{display:block;width:100%}}
+</style>
 </head>
-
-
-
 <body>
-<div class="masthead">
-    <div class="masthead__inner-wrap">
-        <div class="masthead__menu">
-            <nav id="site-nav" class="greedy-nav">
-                <button>
-                    <div class="navicon"></div>
-                </button>
-                <ul class="visible-links">
-                    <li class="masthead__menu-item masthead__menu-item--lg">
-                        <a href="index.html">HK-PolyU Digital Construction Group</a></li>
-                    <li class="masthead__menu-item">
-                        <a href="About_PI.html">About PI</a>
-                    </li>
-                    <li class="masthead__menu-item">
-                        <a href="Publications.html">Publications</a>
-                    </li>
-                    <li class="masthead__menu-item">
-                        <a href="Research.html">Research</a>
-                    </li>
-                    <li class="masthead__menu-item">
-                        <a href="Team.html">Team</a></li>
-                    <li class="masthead__menu-item">
-                        <a href="3DP_Lab.html">Facilities</a>
-                    </li>
-                    <li class="masthead__menu-item">
-                        <a href="Group_News.html">Group News</a>
-                    </li>
-                </ul>
-                <ul class="hidden-links hidden"></ul>
-            </nav>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home"><span class="brand-mark">DC</span>PolyU Digital Construction Group</a>
+    <button class="menu-btn" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">Menu</button>
+    <ul id="menu" onclick="if(event.target.tagName==='A')this.classList.remove('open')">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About PI</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#lab">Facilities</a></li>
+      <li><a href="#news">News</a></li>
+    </ul>
+  </div>
+</header>
+<main>
+<div class="view" id="v-home" style="padding:0">
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">The Hong Kong Polytechnic University</p>
+        <h1>Building the future, <span>layer by layer.</span></h1>
+        <p class="role"><strong>Prof. Yiwei WENG</strong> leads the Digital Construction Group in the Department of Construction Management and Intelligence at PolyU. The group combines digital fabrication, robotics, AI and advanced materials to make construction more automated, sustainable and intelligent.</p>
+        <div class="tags">
+          <span class="tag">3D Concrete Printing</span>
+          <span class="tag">Construction Robotics</span>
+          <span class="tag">AI in Construction</span>
+          <span class="tag">Multi-material Fabrication</span>
+          <span class="tag">Sustainable Materials</span>
         </div>
-    </div>
-</div>
-<div id="main" role="main">
-    <div class="sidebar sticky">
-        <div itemscope="" itemtype="http://schema.org/Person">
-            <div class="author__avatar"><img src="img/YiweiWENG.png" class="author__avatar" alt="Yiwei WENG">
-            </div>
-            <div class="author__content">
-                <h3 class="author__name" style="text-align: center">PI:<br/> Prof. Yiwei WENG</h3>
-                <p class="author__bio"> Assistant Professor, <br/>
-                    <a class="link primary"
-                       href="https://research.polyu.edu.hk/en/organisations/department-of-building-and-real-estate"
-                       rel="Organisation">Department of Construction Management and Intelligence,</a><br/>
-                    <a class="link primary"
-                       href="https://www.polyu.edu.hk/"
-                       rel="Organisation">The Hong Kong Polytechnic University</a>
-                </p>
-            </div>
-            <div class="author__urls-wrapper">
-                <button class="btn btn--inverse">Follow</button>
-                <ul class="author__urls social-icons">
-                    <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> Hong Kong SAR</li>
-                    <li><a href="mailto:yiwei.weng@polyu.edu.hk"><i class="fas fa-fw fa-envelope"
-                                                                    aria-hidden="true"></i> Email</a>
-                    </li>
-                    <li><a href="https://www.researchgate.net/profile/Yiwei-Weng"><i class="fab fa-fw fa-researchgate"
-                                                                                     aria-hidden="true"></i>
-                        ResearchGate</a></li>
-                    <li><a href="https://hk.linkedin.com/in/yiwei-weng-翁毅伟-5bb7aab1"><i class="fab fa-fw fa-linkedin"
-                                                                                        aria-hidden="true"></i>
-                        LinkedIn</a></li>
-                    <li><a href="https://github.com/wengyiwei"><i class="fab fa-fw fa-github" aria-hidden="true"></i>
-                        Github</a></li>
-                    <li><a href="https://scholar.google.com.sg/citations?user=4o64KyoAAAAJ&hl=zh-CN"><i
-                            class="fas fa-fw fa-graduation-cap"></i> Google Scholar</a></li>
-                    <li><a href="https://orcid.org/0000-0001-5637-1415"><i class="ai ai-orcid-square ai-fw"></i>
-                        ORCID</a></li>
-                </ul>
-            </div>
+        <div class="btns">
+          <a class="btn primary" href="mailto:yiwei.weng@polyu.edu.hk">Contact</a>
+          <a class="btn" href="https://scholar.google.com.sg/citations?user=4o64KyoAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+          <a class="btn" href="https://orcid.org/0000-0001-5637-1415" target="_blank" rel="noopener">ORCID</a>
+          <a class="btn" href="https://www.researchgate.net/profile/Yiwei-Weng" target="_blank" rel="noopener">ResearchGate</a>
+          <a class="btn" href="https://github.com/wengyiwei" target="_blank" rel="noopener">GitHub</a>
         </div>
+      </div>
+      <div class="portrait">
+        <img src="assets/img/profile.jpg" alt="Prof. Yiwei WENG">
+        <div class="badge"><b>World's Top 2% Scientists</b>Stanford University, single-year list, 2025 &amp; 2026</div>
+      </div>
     </div>
 
+    <div class="stats">
+      <div class="stat"><b>2021</b><span>Group founded at PolyU</span></div>
+      <div class="stat"><b>12+</b><span>Current postdoc &amp; PhD researchers</span></div>
+      <div class="stat"><b>5</b><span>Postdoc alumni now in academic posts</span></div>
+      <div class="stat"><b>8</b><span>Technologies licensed to industry</span></div>
+    </div>
+  </div>
+</section>
 
 
-    <article class="page" itemscope="" itemtype="http://schema.org/CreativeWork">
-        <meta itemprop="headline" content="About me">
-        <meta itemprop="description" content="About me">
-        <div class="page__inner-wrap">
-            <p>
-            <table class="home_page">
-                <tr>
-                    <td class="welcome_photo"><img src="img/Homepage_img/3DPrinter.png" width="200"></td>
-                    <td class="welcome_photo"><img src="img/Homepage_img/Welcome.png"></td>
-                </tr>
-            </table>
-            </p>
-            <header><h1 class="page__title" itemprop="headline"
-                        style="text-align: center;color: #3b5998;font-size: 38px">Digital Construction Group at HK-PolyU</h1></header>
+<section class="welcome alt" id="h-welcome">
+  <div class="wrap">
+    <div class="wel-grid">
+      <img class="wel-logo" src="assets/img/hp_3DPrinter.jpg" alt="Digital Construction Group logo">
+      <div>
+        <img class="wel-word" src="assets/img/hp_Welcome.jpg" alt="Welcome!">
+        <h2>Digital Construction Group at HK-PolyU</h2>
+        <h3 class="wel-sub">About us</h3>
+        <p class="lead">Welcome to the webpage of our research group at the Department of Building and Real Estate, The Hong Kong Polytechnic University. Our current research areas are:</p>
+        <ul class="wel-areas"><li>Additive Manufacturing</li><li>Construction Materials</li><li>Robotics for Building and Construction</li></ul>
+      </div>
+    </div>
+    <div class="car" id="car">
+      <div class="car-track" id="cart" tabindex="0" aria-label="Group highlights"><figure class="sl"><button class="ph" data-src="assets/img/hp_3DPrinter.jpg" aria-label="Enlarge: AI, robotics and 3D printing for construction"><img loading="lazy" src="assets/img/hp_3DPrinter.jpg" alt="AI, robotics and 3D printing for construction"></button></figure><figure class="sl"><button class="ph" data-src="assets/img/hp_PBU.jpg" aria-label="Enlarge: 3D printed prefabricated bathroom unit"><img loading="lazy" src="assets/img/hp_PBU.jpg" alt="3D printed prefabricated bathroom unit"></button></figure><figure class="sl"><button class="ph" data-src="assets/img/hp_BIM_To_Path.jpg" aria-label="Enlarge: BIM to toolpath lattice printing"><img loading="lazy" src="assets/img/hp_BIM_To_Path.jpg" alt="BIM to toolpath lattice printing"></button></figure><figure class="sl"><button class="ph" data-src="assets/img/hp_Small_scale_printing.jpg" aria-label="Enlarge: Small-scale printed elements"><img loading="lazy" src="assets/img/hp_Small_scale_printing.jpg" alt="Small-scale printed elements"></button></figure><figure class="sl"><button class="ph" data-src="assets/img/hp_Bonding.jpg" aria-label="Enlarge: Interlayer bonding agent deposition"><img loading="lazy" src="assets/img/hp_Bonding.jpg" alt="Interlayer bonding agent deposition"></button></figure><figure class="sl"><button class="ph" data-src="assets/img/hp_Curved_Printing.jpg" aria-label="Enlarge: Printing on curved membrane formwork"><img loading="lazy" src="assets/img/hp_Curved_Printing.jpg" alt="Printing on curved membrane formwork"></button></figure><figure class="sl"><button class="ph" data-src="assets/img/hp_Chair.jpg" aria-label="Enlarge: Robotic printing of a free-form element"><img loading="lazy" src="assets/img/hp_Chair.jpg" alt="Robotic printing of a free-form element"></button></figure></div>
+      <div class="car-ctl"><button class="car-b" id="carp" aria-label="Previous">‹</button><div class="car-dots" id="card"></div><button class="car-b" id="carn" aria-label="Next">›</button></div>
+    </div>
+  </div>
+</section>
+<!-- ABOUT -->
+<section id="h-about" class="alt">
+  <div class="wrap about-grid">
+    <div>
+      <p class="eyebrow">About the PI</p>
+      <h2>Prof. Yiwei WENG</h2>
+      <p class="lead" style="margin-bottom:18px">Assistant Professor, Department of Construction Management and Intelligence, The Hong Kong Polytechnic University</p>
+      <p>Dr. Weng holds dual bachelor's degrees in Materials Science &amp; Engineering and Financial Engineering from the University of Science and Technology Beijing, and an M.S. in Mechanical and Aerospace Engineering and a Ph.D. in Civil and Environmental Engineering from Nanyang Technological University (NTU), Singapore. He was a Research Fellow at NTU from 2020 to 2021 and joined PolyU as an Assistant Professor in 2021.</p>
+      <p>His research covers additive manufacturing, construction materials and robotics for building and construction. Work from his group spans printable cementitious composites, multi-material printing, BIM-to-robot workflows and generative AI for materials design. Several of these technologies have been licensed to industry partners in Singapore.</p>
+      <p><a class="more" href="#about">Full CV, talks &amp; service →</a></p>
+    </div>
+    <div class="facts">
+      <h3>Editorial</h3>
+      <ul>
+        <li>Editorial Board, <i>Scientific Reports</i> (2024–)</li>
+        <li>Editorial Board, <i>Materials Science in Additive Manufacturing</i> (2021–)</li>
+        <li>Guest Editor, 5 special issues (<i>Buildings</i>, <i>Sustainability</i>, <i>Adv. Civil Eng.</i>)</li>
+      </ul>
+      <h3>Memberships</h3>
+      <ul>
+        <li>RILEM · ASCE</li>
+        <li>Asian Concrete Federation, 3DCP Technical Committee</li>
+        <li>PolyU RISUD · RCRE · RI-AM</li>
+      </ul>
+      <h3>Teaching</h3>
+      <ul>
+        <li>3D Printing in Construction: Principles and Applications</li>
+        <li>Construction Technology &amp; Materials · Capstone Project</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
-            <section class="page__content" itemprop="text">
-                <h1>About us </h1>
-                <ul>
-                    Welcome to the webpage of our research group at the Department of Building and Real Estate, The Hong
-                    Kong Polytechnic University. Our current research areas are:
-                    <br/>
-                    <br/><strong>-</strong>Additive Manufacturing
-                    <br/><strong>-</strong>Construction Materials
-                    <br/><strong>-</strong>Robotics for Building and Construction
-                </ul>
-            </section>
+<!-- RESEARCH -->
+<section id="h-research">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Research</p>
+        <h2>What we work on</h2>
+        <p class="lead">Four connected themes, from mix design to robotic fabrication.</p>
+      </div>
+      <a class="more" href="#research">All research projects →</a>
+    </div>
+    <div class="research">
+      <article class="rcard">
+        <div class="img"><img loading="lazy" src="assets/img/multi-robot-system.jpg" alt="Multi-robot 3D printing"></div>
+        <div class="body">
+          <span class="num">01</span>
+          <h3>Construction Robotics &amp; Embodied AI</h3>
+          <p>Mobile and collaborative robots that print, place reinforcement and assemble on site, driven directly by BIM.</p>
+          <ul>
+            <li>BIM-enabled robot control integrating rebar placement with 3DCP</li>
+            <li>Motion planning for mobile robots in dynamic construction sites</li>
+            <li>LLM agents for robotic construction using IFC models</li>
+          </ul>
         </div>
-        <div class="swiper mySwiper">
-            <div class="swiper-wrapper">
-                <h1></h1>
-                <div class="swiper-slide">
-                    <img src="img/Homepage_img/Home.png"/>
-                </div>
-                <div class="swiper-slide">
-                    <img src="img/Homepage_img/PBU.png"/>
-                </div>
-                <div class="swiper-slide">
-                    <img src="img/Homepage_img/BIM_To_Path.png"/>
-                </div>
-                <div class="swiper-slide">
-                    <img src="img/Homepage_img/Small_scale_printing.png"/>
-                </div>
-                <div class="swiper-slide">
-                    <img src="img/Homepage_img/Bonding.png"/>
-                </div>
-                <div class="swiper-slide">
-                    <img src="img/Homepage_img/Curved_Printing.png"/>
-                </div>
-                <div class="swiper-slide">
-                    <img src="img/Homepage_img/Chair.png"/>
-                </div>
-            </div>
-            <div class="swiper-pagination"></div>
+      </article>
+      <article class="rcard">
+        <div class="img"><img loading="lazy" src="assets/img/multi-materials-shcc-normal.jpg" alt="Multi-material printing"></div>
+        <div class="body">
+          <span class="num">02</span>
+          <h3>Multi-material 3D Concrete Printing</h3>
+          <p>Process design that combines brittle and ductile materials in one print, for stronger and functional structures.</p>
+          <ul>
+            <li>SHCC bonding agents for interlayer and flexural performance</li>
+            <li>Automated hybrid reinforcement with textiles and SHCC</li>
+            <li>Synchronized concrete and bonding-agent deposition</li>
+          </ul>
         </div>
-
-        <!-- Swiper JS -->
-        <script src="js/swiper-bundle.min.js"></script>
-
-        <!-- Initialize Swiper -->
-
-        <script>
-            var swiper = new Swiper(".mySwiper", {
-                effect: "coverflow",
-                grabCursor: true,
-                loop: true,
-                centeredSlides: true,
-                slidesPerView: "auto",
-                coverflowEffect: {
-                    rotate: 50,
-                    stretch: 0,
-                    depth: 100,
-                    modifier: 1,
-                    slideShadows: true,
-                },
-                pagination: {
-                    el: ".swiper-pagination",
-                },
-            });
-        </script>
-        <div class="page__inner-wrap">
-            <section class="page__content" itemprop="text">
-                <h1>Contact us </h1>
-                <ul>
-                    <li><strong>Phone</strong>: +852 2766 5802</li>
-                    <li><strong>Email</strong>: yiwei.weng@polyu.edu.hk</li>
-                    <li><strong>Address</strong>: Department of Building and Real Estate, The Hong Kong Polytechnic University, Hong Kong (China).</li>
-                <div class="entry-content">
-                    <script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=300&t=tt&d=h_QTEFpnswdPDDeUeDMz_yEFKde8fJVuCqw7bOnUAiE'></script> 
-                </div>
-                </ul>
-            </section>
+      </article>
+      <article class="rcard">
+        <div class="img"><img loading="lazy" src="assets/img/Generative-AI.jpg" alt="Generative AI for materials"></div>
+        <div class="body">
+          <span class="num">03</span>
+          <h3>AI-driven Materials Design</h3>
+          <p>Generative and data-driven models that design concrete for performance and sustainability targets.</p>
+          <ul>
+            <li>Generative AI for performance-based ECC design</li>
+            <li>Inverse design of concrete using global waste glass</li>
+            <li>Data-driven prediction of size effect and fracture</li>
+          </ul>
         </div>
-        
+      </article>
+      <article class="rcard">
+        <div class="img"><img loading="lazy" src="assets/img/IBA_ECC_LCA.jpg" alt="Sustainable printable ECC"></div>
+        <div class="body">
+          <span class="num">04</span>
+          <h3>Sustainable Printable Composites</h3>
+          <p>Low-carbon printable cementitious composites made with waste streams, assessed over their life cycle.</p>
+          <ul>
+            <li>3D printable ECC with incineration bottom ash</li>
+            <li>Recycled tile, diatomite and steel slag as binders and curing agents</li>
+            <li>Cost, carbon and productivity of printed vs. precast units</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
 
-    </article>
+<!-- PUBLICATIONS -->
+<section id="h-publications" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Publications</p>
+        <h2>Selected recent papers</h2>
+        <p class="lead">* corresponding author</p>
+      </div>
+      <a class="more" href="#publications">Full publication list →</a>
+    </div>
+    <ol class="pubs">
+      <li class="pub"><span class="yr">2026</span><div>
+        <p class="t"><a href="https://doi.org/10.1016/j.autcon.2026.106888" target="_blank" rel="noopener">Multi-agent framework for schema-guided reasoning and tool-augmented interaction with IFC models</a></p>
+        <p class="a">Gao, Y., Hu, F., Chai, C., <b>Weng, Y.*</b>, &amp; Li, H.</p>
+        <p class="j">Automation in Construction, 186, 106888</p></div></li>
+      <li class="pub"><span class="yr">2026</span><div>
+        <p class="t"><a href="https://doi.org/10.1016/j.resconrec.2025.108775" target="_blank" rel="noopener">Generative inverse design of sustainable concrete via global waste glass recycling</a></p>
+        <p class="a">Yu, J., Xue, S., Ye, J., Teng, F., Yang, M., Yu, J., Yang, Z., <b>Weng, Y.*</b>, Dai, J.G., &amp; Mechtcherine, V.</p>
+        <p class="j">Resources, Conservation and Recycling, 227, 108775</p></div></li>
+      <li class="pub"><span class="yr">2026</span><div>
+        <p class="t"><a href="https://doi.org/10.1016/j.cemconcomp.2025.106361" target="_blank" rel="noopener">Multi-material 3D concrete printing: Automated hybrid reinforcements using textile and strain-hardening cementitious composites</a></p>
+        <p class="a">Teng, F., Yang, M., Yu, J., <b>Weng, Y.*</b>, &amp; Mechtcherine, V.</p>
+        <p class="j">Cement and Concrete Composites, 106361</p></div></li>
+      <li class="pub"><span class="yr">2025</span><div>
+        <p class="t"><a href="https://doi.org/10.1016/j.autcon.2025.106334" target="_blank" rel="noopener">Optimized motion planning for mobile robots in dynamic construction environments with low-feature mapping and pose-based positioning</a></p>
+        <p class="a">Du, S., Du, M., Gao, Y., Yang, M., Hu, F., &amp; <b>Weng, Y.*</b></p>
+        <p class="j">Automation in Construction, 177, 106334</p></div></li>
+      <li class="pub"><span class="yr">2025</span><div>
+        <p class="t"><a href="https://doi.org/10.1016/j.cemconcomp.2025.105933" target="_blank" rel="noopener">Leveraging incinerator bottom ash for mitigating early age shrinkage in 3D printed engineered cementitious composites</a></p>
+        <p class="a">Yu, J., Xu, F., Zhang, H., Ye, J., Yu, J., Dai, J.G., &amp; <b>Weng, Y.*</b></p>
+        <p class="j">Cement and Concrete Composites, 157, 105933</p></div></li>
+      <li class="pub"><span class="yr">2025</span><div>
+        <p class="t"><a href="https://doi.org/10.1016/j.conbuildmat.2025.139994" target="_blank" rel="noopener">Size-dependent model to predict the flexural strength of 3D printed engineered cementitious composites beams</a></p>
+        <p class="a">Yu, J., Teng, F., Ye, J., Zhang, D., Yu, K., Yu, J., Dai, J.G., &amp; <b>Weng, Y.*</b></p>
+        <p class="j">Construction and Building Materials, 462, 139994</p></div></li>
+      <li class="pub"><span class="yr">2025</span><div>
+        <p class="t"><a href="https://doi.org/10.1007/s00158-025-04084-x" target="_blank" rel="noopener">Process simulation-informed topology optimization for formwork-based concrete casting</a></p>
+        <p class="a">Tong, W., Zhai, X., <b>Weng, Y.*</b>, &amp; Wu, J.</p>
+        <p class="j">Structural and Multidisciplinary Optimization, 68(8)</p></div></li>
+      <li class="pub"><span class="yr">2025</span><div>
+        <p class="t"><a href="https://doi.org/10.1016/j.engfracmech.2024.110794" target="_blank" rel="noopener">A data-driven approach to predicting multifactor-influenced flexural size effect and fracture behaviors of concrete</a></p>
+        <p class="a">Ye, J., Uddin, M.N., Yu, J., Xu, T., Zhan, Y., Zhang, D., &amp; <b>Weng, Y.*</b></p>
+        <p class="j">Engineering Fracture Mechanics, 315, 110794</p></div></li>
+    </ol>
+    <div class="ip">
+      <div><b>Patents</b>Apparatus and Method for Concrete Additive Manufacturing: SG Patent 11202303070S; WO2022/124982 A1</div>
+      <div><b>Licensed technologies</b>8 NTU technical disclosures licensed to Chip Eng Seng and Teambuild Construction Group</div>
+      <div><b>Book chapter</b>Design 3D printing cementitious materials via Fuller Thompson theory and Marson-Percy model. <i>3D Concrete Printing Technology</i>, Elsevier</div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="h-team">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">People</p>
+        <h2>Our team</h2>
+      </div>
+      <a class="more" href="#team">Team details &amp; alumni →</a>
+    </div>
+
+    <h3 class="subhead">Postdoctoral Fellow</h3>
+    <div class="team">
+      <div class="member"><img loading="lazy" src="assets/img/GaoY.jpg" alt="GAO Yan"><b>Dr. GAO Yan</b><span>2024– · PhD, Cardiff</span></div>
+    </div>
+
+    <h3 class="subhead">PhD Students</h3>
+    <div class="team">
+      <div class="member"><img loading="lazy" src="assets/img/FTeng.jpg" alt="TENG Fei"><b>TENG Fei</b><span>2022–</span></div>
+      <div class="member"><img loading="lazy" src="assets/img/JYu.jpg" alt="YU Jie"><b>YU Jie</b><span>2022– · with Tongji</span></div>
+      <div class="member"><img loading="lazy" src="assets/img/WTong.jpg" alt="TONG Wei"><b>TONG Wei</b><span>2023–</span></div>
+      <div class="member"><img loading="lazy" src="assets/img/SDu.jpg" alt="DU Song"><b>DU Song</b><span>2023–</span></div>
+      <div class="member"><img loading="lazy" src="assets/img/RuanKC.jpg" alt="RUAN Kaicheng"><b>RUAN Kaicheng</b><span>2024–</span></div>
+      <div class="member"><img loading="lazy" src="assets/img/YangMX.jpg" alt="YANG Minxin"><b>YANG Minxin</b><span>2024–</span></div>
+      <div class="member"><img loading="lazy" src="assets/img/HuFJ.jpg" alt="HU Fuji"><b>HU Fuji</b><span>2025–</span></div>
+      <div class="member"><img loading="lazy" src="assets/img/ZhengQ.jpg" alt="ZHENG Qian"><b>ZHENG Qian</b><span>2025–</span></div>
+      <div class="member"><img loading="lazy" src="assets/img/LinYS.jpg" alt="LIN Yangsheng"><b>LIN Yangsheng</b><span>2026–</span></div>
+      <div class="member"><img loading="lazy" src="assets/img/DouCY.jpg" alt="DOU Chaoyu"><b>DOU Chaoyu</b><span>2026–</span></div>
+    </div>
+
+    <h3 class="subhead">Postdoc alumni</h3>
+    <div class="alumni">
+      <div><b>Dr. YE Junhong</b><span>Associate Professor, Southwest Jiaotong University</span></div>
+      <div><b>Dr. ZHUANG Zicheng</b><span>National high-level talent, Hohai University</span></div>
+      <div><b>Dr. XU Fengming</b><span>Lecturer, RMIT University, Australia</span></div>
+      <div><b>Dr. DING Weijian</b><span>Lecturer, Shenzhen University of Information Technology</span></div>
+      <div><b>Dr. ZHANG Jiawen</b><span>Project Researcher, The University of Tokyo</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- LAB -->
+<section id="h-lab" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Facilities</p>
+        <h2>PolyU Digital Construction Laboratory</h2>
+        <p class="lead">Robots, printers, sensing and testing equipment for printing at any scale, from the bench to full-size elements.</p>
+      </div>
+      <a class="more" href="#lab">Full equipment list →</a>
+    </div>
+    <div class="lab">
+      <div class="equip"><div class="img"><img loading="lazy" src="assets/img/AGV-robot.jpg" alt=""></div><p><b>Composite mobile robot</b>AGV (55 kg payload, 32-beam LiDAR) with 10 kg arm</p></div>
+      <div class="equip"><div class="img"><img loading="lazy" src="assets/img/IRB2600.jpg" alt=""></div><p><b>Industrial robot arm</b>ROS control platform, 12 kg payload, 1.65 m reach</p></div>
+      <div class="equip"><div class="img"><img loading="lazy" src="assets/img/Gantry.jpg" alt=""></div><p><b>Gantry printer</b>Self-designed, Klipper3D control system</p></div>
+      <div class="equip"><div class="img"><img loading="lazy" src="assets/img/PFT_swing_L.jpg" alt=""></div><p><b>Concrete pumps</b>PFT Swing L and small-scale pump</p></div>
+      <div class="equip"><div class="img"><img loading="lazy" src="assets/img/songling-agv.jpg" alt=""></div><p><b>Scout Mini AGV</b>Mobile platform for navigation research</p></div>
+      <div class="equip"><div class="img"><img loading="lazy" src="assets/img/apple-vision-pro.jpg" alt=""></div><p><b>Apple Vision Pro</b>VR/MR-enabled human–robot collaboration</p></div>
+      <div class="equip"><div class="img"><img loading="lazy" src="assets/img/ATI_Net_F_T_System.jpg" alt=""></div><p><b>Network F/T sensor</b>Force–torque sensing for robotic tasks</p></div>
+      <div class="equip"><div class="img"><img loading="lazy" src="assets/img/Mechanical_Test.jpg" alt=""></div><p><b>Mechanical testing</b>Plus Vicat, NIR and infrared imaging</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section id="h-news">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">News</p>
+        <h2>Recent highlights</h2>
+      </div>
+      <a class="more" href="#news">All news &amp; activities →</a>
+    </div>
+    <div class="news-grid">
+      <ul class="timeline"><li><time>NOV 2026</time><p>Named Semi-Final Winner (Cat. A), Micro Fund Scheme – Entrepreneurship 2026/27 Cohort 1.</p></li>
+        <li><time>2026</time><p>Featured in <i>Young Blood Under Lion Rock</i> (狮子山下的年轻人), Hunan TV International.</p></li>
+        <li><time>2026</time><p>PhD student YANG Minxin won the Best Presentation Award at RILEM Digital Concrete 2026.</p></li>
+        <li><time>SEP 2025</time><p>VR-enabled human–robot collaboration demonstrated at PolyU Info Day.</p></li>
+        <li><time>AUG 2025</time><p>Visits from Prof. ZHANG Mingzhong (UCL), Prof. ZHOU Xiangming (Brunel) and Prof. JANG Sejun (Kunsan).</p></li>
+        <li><time>JUN 2025</time><p>Research visits to Prof. Nicolas Roussel's team (France–HK Joint Fund) and Prof. Viktor Mechtcherine's team at TU Dresden (Germany–HK Joint Fund).</p></li>
+        <li><time>MAY 2025</time><p>Visits to NUS, NTU and A*STAR in Singapore, supported by the K. C. Wong Education Foundation.</p></li>
+        <li><time>SEP 2024</time><p>First team-built meter-scale printed spiral vase; two papers presented at Digital Concrete 2024, TU Munich.</p></li>
+      </ul>
+      <div>
+        <div class="honors"><div class="honor"><div class="aw-ic" aria-hidden="true">★</div><p><b>Micro Fund Scheme – Semi-Final Winner (Cat. A)</b>Entrepreneurship 2026/27 Cohort 1, Nov 2026</p></div>
+          <div class="honor"><img loading="lazy" src="assets/img/2026-DC-BestPresentation.jpg" alt=""><p><b>Best Presentation Award</b>RILEM Digital Concrete 2026 · YANG Minxin</p></div>
+          <div class="honor"><img loading="lazy" src="assets/img/20251021-Donation-David.jpg" alt=""><p><b>Industry donation</b>From Ir. Dr. David Kwok, industry collaborator and alumnus, 2025</p></div>
+          <div class="honor"><img loading="lazy" src="assets/img/2025-06-Most_downloaded_award.jpg" alt=""><p><b>Highly Downloaded Paper Award</b>2025</p></div>
+          <div class="honor"><img loading="lazy" src="assets/img/20250423_NSFC-RGC-Dusong.jpg" alt=""><p><b>Best Presentation Award</b>DU Song, 2025</p></div>
+          <div class="honor"><img loading="lazy" src="assets/img/TengF.jpg" alt=""><p><b>ASTM Best Student Paper Award</b>4th Int. Conf. on 3D Construction Printing, 2023 · TENG Fei</p></div>
+        </div>
+        <p class="press"><b>In the press:</b> The Straits Times, ScienceDaily, 3DPrint.com, The Engineer, News Atlas, Global Construction Review, 3D打印技术参考.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JOIN -->
+<section id="h-join" style="padding-top:0">
+  <div class="wrap">
+    <div class="join">
+      <div>
+        <p class="eyebrow">Opportunities</p>
+        <h2>Join the group</h2>
+        <p>We are recruiting PhD/MPhil students, postdoctoral fellows and research assistants interested in 3D concrete printing, construction robotics, AI and sustainable materials. Please email Prof. Weng with your CV and a short research statement.</p>
+      </div>
+      <div class="btns" style="flex-direction:column;align-items:stretch">
+        <a class="btn primary" href="#" data-doc="phd">View PhD / MPhil advertisement</a>
+        <a class="btn" href="#" data-doc="postdoc">View postdoctoral advertisement</a>
+        <a class="btn" href="mailto:yiwei.weng@polyu.edu.hk?subject=Research%20Assistant%20position">Research Assistant enquiry</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="contact" id="h-contact">
+  <div class="wrap">
+    <p class="eyebrow">Contact us</p>
+    <h2>Get in touch</h2>
+    <div class="ct-grid">
+      <div class="ct"><span>Phone</span><b>+852 2766 5802</b></div>
+      <div class="ct"><span>Email</span><b><a href="mailto:yiwei.weng@polyu.edu.hk">yiwei.weng@polyu.edu.hk</a></b></div>
+      <div class="ct"><span>Address</span><b>Department of Building and Real Estate, The Hong Kong Polytechnic University, Hong Kong (China)</b></div>
+    </div>
+    <div class="ct ct-map"><span>Visitors</span><script type="text/javascript" id="clustrmaps" src="https://cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=300&t=tt&d=h_QTEFpnswdPDDeUeDMz_yEFKde8fJVuCqw7bOnUAiE"></script></div>
+  </div>
+</section>
 </div>
+<section class="view" id="v-about" hidden><div class="wrap"><div class="vhead"><p class="eyebrow">About the PI</p><h1>Prof. Yiwei WENG</h1></div><div class="struct struct-about">
+<div class="ab-hero">
+  <img class="ab-photo" src="assets/img/profile.jpg" alt="Prof. Yiwei WENG">
+  <div class="ab-intro">
+    <p class="ab-role">Assistant Professor · Department of Construction Management and Intelligence · The Hong Kong Polytechnic University</p>
+    <div class="ab-bio"><p>Dr. Yiwei Weng received his Dual Bachelor’s Degrees in Material Science Engineering and Financial Engineering from the University of Science and Technology Beijing, Master’s degree in Mechanical and Aerospace Engineering from Nanyang Technological University (NTU). He received his Ph.D. in Civil and Environmental Engineering from NTU. Before joining the Department of Building and Real Estate as an Assistant Professor in 2021, he was a research fellow at the NTU (2020-2021).</p><p>Dr. Yiwei Weng's research focuses on Additive Manufacturing, Construction Materials, and Robotics for Building and Construction.</p></div>
+    <p class="ab-mail">yiwei.weng@polyu.edu.hk · +852 2766 5802</p>
+    <div class="btns"><a class="btn" href="https://research.polyu.edu.hk/en/persons/yiwei-weng" target="_blank" rel="noopener">PolyU Research Portal</a><a class="btn" href="https://scholar.google.com.sg/citations?user=4o64KyoAAAAJ" target="_blank" rel="noopener">Google Scholar</a><a class="btn" href="https://orcid.org/0000-0001-5637-1415" target="_blank" rel="noopener">ORCID</a><a class="btn" href="https://www.researchgate.net/profile/Yiwei-Weng" target="_blank" rel="noopener">ResearchGate</a><a class="btn" href="https://hk.linkedin.com/in/yiwei-weng-翁毅伟-5bb7aab1" target="_blank" rel="noopener">LinkedIn</a></div>
+  </div>
+</div>
+<div class="ab-stats">
+  <div><b>21</b><span>talks &amp; seminars (2 keynote, 12 invited)</span></div>
+  <div><b>12</b><span>conference committee roles</span></div>
+  <div><b>7</b><span>editorial board &amp; guest editor roles</span></div>
+  <div><b>14</b><span>journals reviewed for</span></div>
+</div>
+<nav class="chips top"><a class="chip" href="#ab-edu">Education &amp; interests</a><a class="chip" href="#ab-teach">Teaching</a><a class="chip" href="#ab-edit">Editorial</a><a class="chip" href="#ab-conf">Conference service</a><a class="chip" href="#ab-talks">Talks</a><a class="chip" href="#ab-mem">Memberships &amp; reviewing</a></nav>
 
-<div class="page__footer">
-    <footer> <!--<a href="/sitemap/">Sitemap</a>-->
-        <div class="page__footer-follow">
-            <ul class="social-icons">
-                <li><strong>Follow:</strong></li>
-                <li><a href="https://github.com/wengyiwei"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
-                </li>
-                <!--<li><a href="https://walterzwang.github.io/feed.xml"><i class="fa fa-fw fa-rss-square"
-                                                                        aria-hidden="true"></i> Feed</a></li>-->
-            </ul>
-        </div>
-        <div class="page__footer-copyright">© 2022 Prof. Yiwei WENG's Digital Construction Research Group. <!--Powered by <a href="http://jekyllrb.com"
+<section class="nsec" id="ab-edu"><div class="ab-2">
+  <div><h2 class="cat">Education</h2><ol class="edu"><li><span class="ey">2020</span><div><b>Ph.D.</b><span>Nanyang Technological University</span></div></li><li><span class="ey">2015</span><div><b>M.S.</b><span>Nanyang Technological University</span></div></li><li><span class="ey">2014</span><div><b>BEcon</b><span>University of Science and Technology Beijing</span></div></li><li><span class="ey">2014</span><div><b>BEng</b><span>University of Science and Technology Beijing</span></div></li></ol></div>
+  <div><h2 class="cat"><span>Research interests: A<sup>4</sup> in Construction</span></h2><div class="a4g"><div class="a4"><span>A</span><b>AI</b><small>in Construction</small></div><div class="a4"><span>A</span><b>Additive Manufacturing</b><small>in Construction</small></div><div class="a4"><span>A</span><b>Advanced Materials</b><small>in Construction</small></div><div class="a4"><span>A</span><b>Autonomous Robotics</b><small>in Construction</small></div></div></div>
+</div></section>
+
+<section class="nsec" id="ab-teach"><h2 class="cat">Teaching</h2><div class="courses"><div class="course"><span>BRE 265</span><b>Introductory Construction Technology &amp; Materials</b></div><div class="course"><span>BRE 370</span><b>Intermediate Construction Technology &amp; Materials</b></div><div class="course"><span>BRE 326</span><b>Maintenance Technology &amp; Management</b></div><div class="course"><span>BRE 466</span><b>Capstone Project</b></div><div class="course"><span>BRE 538</span><b>3D Printing in Construction: Principles and Applications</b></div></div>
+  <h3 class="sub">Research grant reviewer</h3><ul class="pills"><li>Natural Sciences and Engineering Research Council of Canada (NSERC)</li><li>Multi-Year Research Grant (MYRG) of University of Macau</li><li>National Natural Science Foundation of China</li><li>Guangdong Department of Science and Technology</li></ul></section>
+
+<section class="nsec" id="ab-edit"><h2 class="cat">Editorial activities</h2>
+  <div class="ab-2"><div><h3 class="sub">Editorial board member</h3><div class="ebg"><div class="ebc"><span>2024-</span><b>Scientific Reports</b></div><div class="ebc"><span>2021-</span><b>Materials Science in Additive Manufacturing</b></div></div></div>
+  <div><h3 class="sub">Guest editor</h3><ul class="gel"><li><span class="gy">2024</span><div>Key Technologies and Innovative Applications of 3D Concrete Printing, Journal of Buildings</div></li><li><span class="gy">2023</span><div>High-Performance Concrete: Modification Methods, Sustainability, and Multifunctional Applications, Journal of Buildings</div></li><li><span class="gy">2022</span><div>Recent Advances in Sustainable Construction Materials: Design, Preparation, Evaluation, and Performance Optimization of New Concrete Materials, Journal of Sustainability</div></li><li><span class="gy">2022</span><div>High-performance Concrete: Constituents, Properties and Applications, Journal of Buildings</div></li><li><span class="gy">2021</span><div>Advanced Concrete Technology and its Structural Applications, Advances in Civil Engineering</div></li></ul></div></div></section>
+
+<section class="nsec" id="ab-conf"><h2 class="cat">Conference committees</h2><ul class="roles"><li class="ry"><span>2025</span></li><li class="rr"><span class="rb o">Organizing committee members</span><span class="rt">Frontiers of Digital Twins in Intelligent Manufacturing and Smart Cities, Hong Kong SAR</span></li><li class="ry"><span>2024</span></li><li class="rr"><span class="rb o">Organizing committee members</span><span class="rt">The 5th International Conference on 3D Construction Printing, Hong Kong SAR</span></li><li class="rr"><span class="rb s">International Scientific Committee</span><span class="rt">The 5th International Conference on 3D Construction Printing, Hong Kong SAR</span></li><li class="rr"><span class="rb o">Organizing committee members</span><span class="rt">Asian Coalition for Building Science and Construction Engineering International Workshop, Hong Kong SAR</span></li><li class="rr"><span class="rb c">Session Chair</span><span class="rt">The 30th International Conference on Computational &amp; Experimental Engineering and Sciences (ICCES2024), August 3-6, Singapore</span></li><li class="rr"><span class="rb s">Scientific Committee</span><span class="rt">第四届3D打印混凝土材料与结构国际会议, May 17-19，Hangzhou</span></li><li class="ry"><span>2023</span></li><li class="rr"><span class="rb s">International Scientific Committee</span><span class="rt">International Symposium on Life Cycle Maintenance of Concrete Infrastructure, September 25-26, The Hong Kong Polytechnic University, Hong Kong, China</span></li><li class="rr"><span class="rb c">Session Chair</span><span class="rt">The 4th International Conference on 3D Construction Printing, July 19-21, Nanyang Technological University, Singapore</span></li><li class="rr"><span class="rb s">International Scientific Committee</span><span class="rt">The 4th International Conference on 3D Construction Printing, July 19-21, Nanyang Technological University, Singapore</span></li><li class="rr"><span class="rb c">Session Chair</span><span class="rt">2022/23 NSFC-RGC Conference on Frontiers of Industrial Big Data and Intelligent Systems, April 28-May 01, Hong Kong SAR</span></li><li class="rr"><span class="rb c">Session Chair</span><span class="rt">第十二届全国高强与高性能混凝土学术交流会, April 14-16, Beijing</span></li><li class="ry"><span>2022</span></li><li class="rr"><span class="rb c">Session Chair</span><span class="rt">The 2nd Digital Twin International Conference (DigiTwin 2022), March 26-28, online, Hong Kong SAR, China</span></li></ul></section>
+
+<section class="nsec" id="ab-talks"><h2 class="cat">Talks &amp; seminars</h2>
+  <p class="legend"><span class="rb k">Keynote</span><span class="rb i">Invited</span><span class="rb s">Speaker</span></p>
+  <ul class="roles"><li class="ry"><span>2024</span></li><li class="rr"><span class="rb i">Invited Speaker</span><span class="rt">School of Civil Engineering, Wuhan University, Dec 13, Wuhan</span></li><li class="rr"><span class="rb i">Invited Speaker</span><span class="rt">College of Civil Engineering and Architecture, Zhejiang University, May 18, Hangzhou</span></li><li class="rr"><span class="rb i">Invited Speaker</span><span class="rt">第四届3D打印混凝土材料与结构国际会议, May 17-19, Hangzhou</span></li><li class="ry"><span>2023</span></li><li class="rr"><span class="rb s">Speaker</span><span class="rt">11th International Symposium on Impact Engineering, Dec 03-05, Perth, Australia</span></li><li class="rr"><span class="rb k"><a href="https://mp.weixin.qq.com/s/0WKfxvt0yReTKE_V-Y8ixA" target="_blank" rel="noopener">Keynote Speaker ↗</a></span><span class="rt">Academic Symposium on Sustainable Conversion of Organic Wastes, Nov 16-18, Zhejiang University, China</span></li><li class="rr"><span class="rb s">Speaker</span><span class="rt">第三届 3D 打印混凝土材料与结构国际会议, June 16-18, Lanzhou, China</span></li><li class="rr"><span class="rb s">Speaker</span><span class="rt">第十届全国再生混凝土学术交流会暨第六届全国建筑固废学术交流会, May 12-14, Fuzhou, China</span></li><li class="rr"><span class="rb i">Invited Speaker</span><span class="rt">2022/23 NSFC-RGC Conference on Frontiers of Industrial Big Data and Intelligent Systems, April 28-May 01, Hong Kong SAR</span></li><li class="rr"><span class="rb s">Speaker</span><span class="rt">第十二届全国高强与高性能混凝土学术交流会, April 14-16, Beijing, China</span></li><li class="rr"><span class="rb i"><a href="https://www.bilibili.com/video/BV1ZL411o7LZ/?spm_id_from=333.788&amp;vd_source=46f8f6fd493a00882b060efa0358ff80" target="_blank" rel="noopener">Invited Speaker ↗</a></span><span class="rt">School of Civil Engineering &amp; Transportation, South China University of Technology, March 16, online, China</span></li><li class="ry"><span>2022</span></li><li class="rr"><span class="rb s">Speaker</span><span class="rt">The 3rd RILEM International Conference on Concrete and Digital Fabrication (Digital Concrete 2022), June 26-29, Loughborough University, UK</span></li><li class="rr"><span class="rb i">Invited Speaker</span><span class="rt">Department of Civil and Environmental Engineering, National University of Singapore, June 01, Singapore</span></li><li class="ry"><span>2021</span></li><li class="rr"><span class="rb i">Invited Speaker</span><span class="rt">The 1st NSFC-RGC Young Scholars Forum: Forum on the Frontiers of Future-oriented Intelligent Transportation Infrastructure Development, December 10-12, Xi An, China</span></li><li class="rr"><span class="rb k"><a href="https://www.youtube.com/watch?v=yPF5y_VMYyI" target="_blank" rel="noopener">Keynote Speaker ↗</a></span><span class="rt">International Conference on Advances in Construction Materials and Structures, December 15-17, online, India</span></li><li class="rr"><span class="rb i">Invited Speaker</span><span class="rt">The Hong Kong Polytechnic Univerity, online, January 14, Hong Kong SAR, China</span></li><li class="ry"><span>2020</span></li><li class="rr"><span class="rb i">Invited Speaker</span><span class="rt">Swiss Federal Laboratories for Materials Science and Technology (EMPA), January 16, Zurich, Switzerland</span></li><li class="ry"><span>2019</span></li><li class="rr"><span class="rb i">Invited Speaker</span><span class="rt">University of Science and Technology Beijing, June 20, Beijing China</span></li><li class="rr"><span class="rb i">Invited Speaker</span><span class="rt">Northwestern Polytechnical University, April 16, Xi An, China</span></li><li class="ry"><span>2018</span></li><li class="rr"><span class="rb i">Invited Speaker</span><span class="rt">Chong Qing University, November 11, Chong Qing, China</span></li><li class="rr"><span class="rb s">Speaker</span><span class="rt">3rd International Conference on Progress in Additive Manufacturing, May 14-17, Nanyang Technological University, Singapore</span></li><li class="ry"><span>2016</span></li><li class="rr"><span class="rb s">Speaker</span><span class="rt">2nd International Conference on Progress in Additive Manufacturing, May 16-19, Nanyang Technological University, Singapore</span></li></ul></section>
+
+<section class="nsec" id="ab-mem"><div class="ab-2">
+  <div><h2 class="cat">Memberships</h2><ul class="meml"><li>委员, 中国复合材料学会复合材料增材制造专业委员会</li><li>Associate Fellow, Institute for Higher Education Research and Development (IHERD), HK PolyU</li><li>Member, The International Union of Laboratories and Experts in Construction Materials, Systems and Structures (RILEM)</li><li>Member, American Society of Civil Engineers (ASCE)</li><li>Member, PolyU Research Institute for Sustainable Urban Development (RISUD)</li><li>Member, PolyU Research Centre for Resources Engineering towards Carbon Neutrality (RCRE)</li><li>Member, PolyU Research Institute for Advanced Manufacturing (RI-AM)</li></ul></div>
+  <div><h2 class="cat">Journal reviewer</h2><div class="jrs"><span class="jr">Automation in Construction</span><span class="jr">Computing in Civil Engineering</span><span class="jr">Composites Part-B</span><span class="jr">Cement and Concrete Composites</span><span class="jr">Construction and Building Materials</span><span class="jr">Materials and Structures</span><span class="jr">Cleaner Production</span><span class="jr">Building and Engineering</span><span class="jr">Materials &amp; Design</span><span class="jr">Ceramics International</span><span class="jr">Thin-wall Structures</span><span class="jr">Virtual and Physical Prototyping</span><span class="jr">Scientific Reports</span><span class="jr">Materials</span></div></div>
+</div></section></div></div></section><section class="view" id="v-research" hidden><div class="wrap"><div class="vhead"><p class="eyebrow">Research</p><h1>Selected research works</h1></div><div class="struct struct-research"><p class="vlead">21 projects and 16 videos across 3 themes. Click any figure to enlarge it.</p><nav class="chips"><a class="chip" href="#rc-0">Construction Robotics <span>10</span></a><a class="chip" href="#rc-1">Process Design <span>5</span></a><a class="chip" href="#rc-2">Construction Materials <span>6</span></a></nav><h2 class="cat" id="rc-0">Construction Robotics</h2><div class="proj-list"><article class="proj has-v"><div class="proj-h"><div><h3>Extracting BIM Information for Lattice Toolpath Planning in Digital Concrete Printing with Developed Dynamo Script: A Case Study</h3><div class="metas"><span class="tag-s v">▶ 1 video</span></div></div><a class="paper" href="https://ascelibrary.org/doi/abs/10.1061/%28ASCE%29CP.1943-5487.0000964" target="_blank" rel="noopener">Read the paper ↗</a></div><div class="vids n1"><video src="assets/video/BIM_to_3DPToolpath.mp4" controls preload="metadata" playsinline></video></div><div class="gal n2"><button class="ph" data-src="assets/img/BIM_To_3DPToolpath.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/BIM_To_3DPToolpath.jpg" alt=""></button><button class="ph" data-src="assets/img/BIM_To_3DPToolpath_1.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/BIM_To_3DPToolpath_1.jpg" alt=""></button></div></article><article class="proj"><div class="proj-h"><div><h3>3D printing of curved concrete surfaces using Adaptable Membrane Formwork</h3><div class="metas"></div></div><a class="paper" href="https://doi.org/10.1016/j.conbuildmat.2019.117075" target="_blank" rel="noopener">Read the paper ↗</a></div><div class="gal n3"><button class="ph" data-src="assets/img/Curved_concrete_surface_printing.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/Curved_concrete_surface_printing.jpg" alt=""></button><button class="ph" data-src="assets/img/Curved_concrete_surface_printing_1.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/Curved_concrete_surface_printing_1.jpg" alt=""></button><button class="ph" data-src="assets/img/Curved_concrete_surface_printing_2.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/Curved_concrete_surface_printing_2.jpg" alt=""></button></div></article><article class="proj has-v"><div class="proj-h"><div><h3>Large-scale 3D printing by a team of mobile robots</h3><div class="metas"><span class="tag-s">co-author work</span><span class="tag-s v">▶ 1 video</span></div></div><a class="paper" href="https://doi.org/10.1016/j.autcon.2018.08.004" target="_blank" rel="noopener">Read the paper ↗</a></div><div class="vids n1"><video src="assets/video/mulit-robot-system.mp4" controls preload="metadata" playsinline></video></div><div class="gal n1"><button class="ph" data-src="assets/img/multi-robot-system.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/multi-robot-system.jpg" alt=""></button></div></article><article class="proj vo"><div class="proj-h"><div><h3>BIM-enabled collaborative-robots 3D concrete printing to construct MiC with reinforcement</h3><div class="metas"><span class="tag-s v">▶ 1 video</span></div></div><a class="paper" href="https://doi.org/10.33430/V30N1THIE-2022-0023" target="_blank" rel="noopener">Read the paper ↗</a></div><div class="vids n1"><video src="assets/video/HKIE_paper_TengFei.mp4" controls preload="metadata" playsinline></video></div></article><article class="proj vo"><div class="proj-h"><div><h3>A BIM-Enabled Robot Control System for Automated Integration between Rebar Reinforcement and 3D Concrete Printing</h3><div class="metas"><span class="tag-s v">▶ 1 video</span></div></div><a class="paper" href="https://doi.org/10.1080/17452759.2024.2332423" target="_blank" rel="noopener">Read the paper ↗</a></div><div class="vids n1"><video src="assets/video/BIM_Rebar_VPP.mp4" controls preload="metadata" playsinline></video></div></article><article class="proj vo"><div class="proj-h"><div><h3>Automatic Drilling for Facade Production by robots, collaborated with our industrial partner</h3><div class="metas"><span class="tag-s">Automatic Drilling for Facade Production by robots, collaborated with our industrial partner</span><span class="tag-s v">▶ 1 video</span></div></div></div><div class="vids n1"><video src="assets/video/Robot-drilling.mp4" controls preload="metadata" playsinline></video></div></article><article class="proj vo"><div class="proj-h"><div><h3>Integrating Artificial Intelligence with BIM to facilitate Architecture, Engineering, and Construction (AEC) Education</h3><div class="metas"><span class="tag-s">Integrating Artificial Intelligence with BIM to facilitate Architecture, Engineering, and Construction (AEC) Education</span><span class="tag-s v">▶ 1 video</span></div></div></div><div class="vids n1"><video src="assets/video/AI_ACE_Teaching.mp4" controls preload="metadata" playsinline></video></div></article><article class="proj vo"><div class="proj-h"><div><h3>Optimized motion planning for mobile robots in dynamic construction environments with low-feature mapping and pose-based positioning</h3><div class="metas"><span class="tag-s v">▶ 1 video</span></div></div><a class="paper" href="https://doi.org/10.1016/j.autcon.2025.106334/" target="_blank" rel="noopener">Read the paper ↗</a></div><div class="vids n1"><video src="assets/video/AGV_motion_planning-2.mp4" controls preload="metadata" playsinline></video></div></article><article class="proj vo"><div class="proj-h"><div><h3>Towards Agent: LLM-based Framework for Robotic Construction by Leveraging IFC</h3><div class="metas"><span class="tag-s v">▶ 1 video</span></div></div><a class="paper" href="https://doi.org/10.22260/ISARC2025/0048" target="_blank" rel="noopener">Read the paper ↗</a></div><div class="vids n1"><video src="assets/video/Towards_ISARC_2025.mp4" controls preload="metadata" playsinline></video></div></article><article class="proj"><div class="proj-h"><div><h3>Energy Consumption Modeling for a Robot Arm in 3D Concrete Printing</h3><div class="metas"></div></div><a class="paper" href="https://iccbei2025.hkust.edu.hk/" target="_blank" rel="noopener">Read the paper ↗</a></div><div class="gal n1"><button class="ph" data-src="assets/img/energy_efficient.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/energy_efficient.jpg" alt=""></button></div></article></div><h2 class="cat" id="rc-1">Process Design</h2><div class="proj-list"><article class="proj has-v"><div class="proj-h"><div><h3>Synchronized
+                    Concrete and Bonding Agent Deposition System for Interlayer Bond Strength Enhancement in 3D
+                    Concrete Printing</h3><div class="metas"><span class="tag-s v">▶ 1 video</span></div></div><a class="paper" href="https://doi.org/10.1016/j.autcon.2020.103546" target="_blank" rel="noopener">Read the paper ↗</a></div><div class="vids n1"><video src="assets/video/Interlayer_Bond_System.mp4" controls preload="metadata" playsinline></video></div><div class="gal n1"><button class="ph" data-src="assets/img/Interlayer_Bond_System.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/Interlayer_Bond_System.jpg" alt=""></button></div></article><article class="proj"><div class="proj-h"><div><h3>Multi-material printing: Development of strain-hardening cementitious composites (SHCC) as bonding materials to enhance interlayer and flexural performance of 3D printed concrete</h3><div class="metas"></div></div><a class="paper" href="https://doi.org/10.1016/j.cemconcomp.2024.105657" target="_blank" rel="noopener">Read the paper ↗</a></div><div class="gal n1"><button class="ph" data-src="assets/img/multi-materials-shcc-normal.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/multi-materials-shcc-normal.jpg" alt=""></button></div></article><article class="proj vo"><div class="proj-h"><div><h3>Multi-material 3D concrete printing: Automated hybrid reinforcements using textile and strain-hardening cementitious composites</h3><div class="metas"><span class="tag-s v">▶ 1 video</span></div></div><a class="paper" href="https://doi.org/10.1016/j.cemconcomp.2025.106361" target="_blank" rel="noopener">Read the paper ↗</a></div><div class="vids n1"><video src="assets/video/Three-materials.mp4" controls preload="metadata" playsinline></video></div></article><article class="proj has-v"><div class="proj-h"><div><h3>Investigation of interlayer adhesion of 3D printable cementitious material from the aspect of printing process</h3><div class="metas"><span class="tag-s v">▶ 1 video</span></div></div><a class="paper" href="https://doi.org/10.1016/j.cemconres.2021.106386" target="_blank" rel="noopener">Read the paper ↗</a></div><div class="vids n1"><video src="assets/video/CCR_thixotropy_process_parameters.mp4" controls preload="metadata" playsinline></video></div><div class="gal n2"><button class="ph" data-src="assets/img/CCR_thixotropy_parameters_theory.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/CCR_thixotropy_parameters_theory.jpg" alt=""></button><button class="ph" data-src="assets/img/CCR_thixotropy_parameters_experiment.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/CCR_thixotropy_parameters_experiment.jpg" alt=""></button></div></article><article class="proj"><div class="proj-h"><div><h3>Modeling and experimental investigation of fiber orientation in cast and 3D-printed cementitious composites</h3><div class="metas"></div></div><a class="paper" href="https://www.accscience.com/journal/MSAM/2/3/10.36922/msam.1603?isShare" target="_blank" rel="noopener">Read the paper ↗</a></div><div class="gal n1"><button class="ph" data-src="assets/img/Fiber_orientation.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/Fiber_orientation.jpg" alt=""></button></div></article></div><h2 class="cat" id="rc-2">Construction Materials</h2><div class="proj-list"><article class="proj has-v"><div class="proj-h"><div><h3>Comparative economic, environmental and productivity assessment of a concrete bathroom unit fabricated through 3D printing and a precast approach</h3><div class="metas"><span class="tag-s v">▶ 1 video</span></div></div><a class="paper" href="https://doi.org/10.1016/j.jclepro.2020.121245" target="_blank" rel="noopener">Read the paper ↗</a></div><div class="vids n1"><video src="assets/video/PBU.mp4" controls preload="metadata" playsinline></video></div><div class="gal n2"><button class="ph" data-src="assets/img/Printed_bathroom.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/Printed_bathroom.jpg" alt=""></button><button class="ph" data-src="assets/img/Printed_bathroom_1.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/Printed_bathroom_1.jpg" alt=""></button></div></article><article class="proj has-v"><div class="proj-h"><div><h3>Design 3D printing cementitious
+                    materials via Fuller Thompson theory and Marson-Percy model</h3><div class="metas"><span class="tag-s v">▶ 2 videos</span></div></div><a class="paper" href="https://doi.org/10.1016/j.conbuildmat.2017.12.112" target="_blank" rel="noopener">Read the paper ↗</a></div><div class="vids n2"><video src="assets/video/3DP_material_modelling.mp4" controls preload="metadata" playsinline></video><video src="assets/video/3DP_material_modelling_1.mp4" controls preload="metadata" playsinline></video></div><div class="gal n2"><button class="ph" data-src="assets/img/3DP_material_modelling_1.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/3DP_material_modelling_1.jpg" alt=""></button><button class="ph" data-src="assets/img/3DP_material_modelling.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/3DP_material_modelling.jpg" alt=""></button></div></article><article class="proj"><div class="proj-h"><div><h3>Size effect on flexural and fracture behaviors of 3D printed engineered cementitious composites : Experimental and numerical studies</h3><div class="metas"></div></div><a class="paper" href="https://doi.org/10.1016/j.engstruct.2023.117062" target="_blank" rel="noopener">Read the paper ↗</a></div><div class="gal n1"><button class="ph" data-src="assets/img/Size_effect_ES.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/Size_effect_ES.jpg" alt=""></button></div></article><article class="proj"><div class="proj-h"><div><h3>Development of 3D printable engineered cementitious composites with incineration bottom ash (IBA) for sustainable and digital construction</h3><div class="metas"></div></div><a class="paper" href="https://doi.org/10.1016/j.jclepro.2023.138639" target="_blank" rel="noopener">Read the paper ↗</a></div><div class="gal n1"><button class="ph" data-src="assets/img/IBA_ECC_LCA.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/IBA_ECC_LCA.jpg" alt=""></button></div></article><article class="proj has-v"><div class="proj-h"><div><h3>Generative AI for performance-based design of engineered cementitious composites</h3><div class="metas"><span class="tag-s v">▶ 1 video</span></div></div><a class="paper" href="https://doi.org/10.1016/j.compositesb.2023.110993" target="_blank" rel="noopener">Read the paper ↗</a></div><div class="vids n1"><video src="assets/video/GenAI_2.mp4" controls preload="metadata" playsinline></video></div><div class="gal n1"><button class="ph" data-src="assets/img/Generative-AI.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/Generative-AI.jpg" alt=""></button></div></article><article class="proj vo"><div class="proj-h"><div><h3>Generative inverse design of sustainable concrete via global waste glass recycling</h3><div class="metas"><span class="tag-s v">▶ 1 video</span></div></div><a class="paper" href="https://doi.org/10.1016/j.resconrec.2025.108775" target="_blank" rel="noopener">Read the paper ↗</a></div><div class="vids n1"><video src="assets/video/AI-Waste-Glass.mp4" controls preload="metadata" playsinline></video></div></article></div></div></div></section><section class="view" id="v-publications" hidden><div class="wrap"><div class="vhead"><p class="eyebrow">Publications</p><h1>Patents, licensed technologies, book chapters, conference and journal papers</h1></div><div class="prose prose-publications">
+
+<h2 id="chapters">Patent</h2>
+<ol><li class="new26">Teng, F., Yang, M., Yu, J., & <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" target="_blank" rel="noopener">Weng, Y.</a> (2026). Automated multi-material 3D concrete printing with hybrid reinforcements for simultaneous flexural strength and ductility enhancement. RILEM Bookseries, Springer, p.425. <a href="https://doi.org/10.1007/978-3-032-36738-9_49" target="_blank" rel="noopener">https://doi.org/10.1007/978-3-032-36738-9_49</a></li><li class="new26">Yang, M., Teng, F., Yu, J., & <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" target="_blank" rel="noopener">Weng, Y.</a> (2026). Non-destructive and real-time detection of surface moisture via near-infrared spectroscopy in 3D printed concrete. RILEM Bookseries, Springer, p.361. <a href="https://doi.org/10.1007/978-3-032-36738-9_42" target="_blank" rel="noopener">https://doi.org/10.1007/978-3-032-36738-9_42</a></li><li class="new26">Teng, F., Ding, W., & <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" target="_blank" rel="noopener">Weng, Y.</a> (2026). Mechanical properties of 3D-printed concrete. Book chapter, CRC Press, p.31. <a href="https://doi.org/10.1201/9781003434863-3" target="_blank" rel="noopener">https://doi.org/10.1201/9781003434863-3</a></li><li class="new26">Du, S., Tong, W., & <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" target="_blank" rel="noopener">Weng, Y.</a> (2026). A strongly typed assembly agent for construction integrating Rhino and multimodal large language models. Proceedings of the International Symposium on Automation and Robotics in Construction (ISARC 2026). <a href="https://doi.org/10.22260/ISARC2026/0043" target="_blank" rel="noopener">https://doi.org/10.22260/ISARC2026/0043</a></li><li class="new26">Gao, Y., Zheng, Q., Hu, F., & <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" target="_blank" rel="noopener">Weng, Y.</a> (2026). FloorPlan2Nav: Semantic-topological navigation from floor plan images as prior maps. Proceedings of the International Symposium on Automation and Robotics in Construction (ISARC 2026). <a href="https://doi.org/10.22260/ISARC2026/0225" target="_blank" rel="noopener">https://doi.org/10.22260/ISARC2026/0225</a></li><li class="new26">Hu, F., Gao, Y., Du, S., Li, Q., & <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" target="_blank" rel="noopener">Weng, Y.</a> (2026). A VLM-based agentic system for autonomous assembly in rebar-reinforced 3D concrete printing. <i>Procedia CIRP</i>, 147, p.7. <a href="https://doi.org/10.1016/j.procir.2026.02.113" target="_blank" rel="noopener">https://doi.org/10.1016/j.procir.2026.02.113</a></li>
+<li>Li, M., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Wong, T. N., Tan, M.
+                J., &amp; Tan, J. S. (2024). <a href="https://patentscope.wipo.int/search/en/detail.jsf?docId=WO2022124982&amp;docAn=SG2021050631" rel="noopener" target="_blank">Apparatus and Method For Concrete Additive Manufacturing</a>. SG Patent 11202303070S
+            </li>
+<li>Li, M., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Wong, T. N., Tan, M.
+                J., &amp; Tan, J. S. (2022). <a href="https://patentscope.wipo.int/search/en/detail.jsf?docId=WO2022124982&amp;docAn=SG2021050631" rel="noopener" target="_blank">Apparatus and Method For Concrete Additive Manufacturing</a>. WO Patent No. WO2022/124982 A1. 
+            </li>
+</ol>
+<h2 id="chapters">Licensed Technical Disclosure</h2>
+<ol>
+<li><a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Li, M., Wong, T.N., Tan, M.J. 3D printable concrete from locally available off-the-shelf products, NTU Ref: 2022-061. Licensed to Chip Eng Seng Pte Ltd.
+            </li>
+<li>Li M., Liu Z., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>,  Lu B., Ting G. H., Lim J. H., Liu Z., Tay Y., Tan K. Q., Quoc N. V., Wong T. N., Tan M. J. 3D Concrete Printed Straight Partition Logo Wall For Chip Eng Seng Corporation Ltd, NTU Ref: 2021-248. Licensed to Chip Eng Seng Pte Ltd.
+            </li>
+<li>Li M., Liu Z.,<a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>,  Lu B., Ting G. H., Lim J. H., Liu Z., Tay Y., Tan K. Q., Quoc N. V., Wong T. N., Tan M. J. 3D Concrete Printed Curvy Partition Logo Wall For Chip Eng Seng Corporation Ltd., NTU Ref: 2021-249. Licensed to Chip Eng Seng Pte Ltd.
+            </li>
+<li>Li, M., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Tay, Y.W.,
+                Wong, T.N., Tan M.J., Lie, L.T. Integrated large-scale 3D concrete printing robotics system and printing parameters, NTU Ref: 2020-087. Licensed to Chip Eng Seng Pte Ltd.
+            </li>
+<li><a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Li, M., Tan, M.J.,
+                Qian, S. Design printable fiber reinforced cementitious materials for large scale printing application, NTU Ref: 2019-309-19. Licensed to Chip Eng Seng Pte Ltd.
+            </li>
+<li>Jeong, M.Y., Li, M., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Tay, Y.W., Wong, T.N., Tan, M.J. 3D printed reception table, NTU Ref: 2019-258. Licensed to Teambuild Construction Group.
+            </li>
+<li>Jeong, M.Y., Li, M., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Tay, Y.W., Wong, T.N., Tan, M.J. 3D printed coffee table, NTU Ref: 2019-257. Licensed to Teambuild Construction Group.
+            </li>
+</ol>
+<h2 id="chapters">Book Chapter &amp; Conference Articles [*Corresponding Author]</h2>
+<ol>
+<li>Du, S., Gao, Y., Tong, W., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a> (2025).Towards Agent: LLM-based Framework for Robotic Construction by Leveraging IFC. 2025 Proceedings of the 42nd ISARC, Montreal, Canada, ISBN 978-0-6458322-2-8, ISSN 2413-5844, p. 358-365. Canda. https://doi.org/10.22260/ISARC2025/0048.
+            </li>
+<li>Teng, F., Ye, J., Yu, J., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a> (2025). Multi-material printing to simultaneously enhance interlayer and flexural performance in 3D concrete printing. 12th International Conference on Fracture Mechanics for Concrete and Concrete Structures, Austria.https://doi.org/10.21012/FC12.1140.
+            </li>
+<li>Liu, T., Du, S., Teng, F., &amp;<a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a> (2025). Energy Consumption Modeling for a Robot Arm in 3D Concrete Printing. The 6th International Conference on Civil and Building Engineering Informatics, Hong Kong SAR. 
+            </li>
+<li>Yu, J., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a>, Teng, F., Ye, J., Yu, K. and Yu, J.T. (2024). Prediction of the flexural strength of 3D printed SHCC beams based on a stochastic size-dependent model. 4th RILEM International Conference on Concrete and Digital Fabrication, Germany. https://link.springer.com/book/10.1007/978-3-031-64269-2
+            </li>
+<li>Teng, F., Ye, J., Yu, J., Li, H., Mechtcherine, V., &amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a> (2024). Enhancing interlayer bond strength and flexural performance in 3D concrete printing with SHCC bonding agents. th RILEM International Conference on Concrete and Digital Fabrication, Germany. https://link.springer.com/book/10.1007/978-3-031-64269-2
+            </li>
+<li>Teng, F., Zhang, D., Li, H., &amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a> (2023). Feasibility study on reinforcement placement with a BIM-enabled collaborative robot system. 4th International Conference on 3D Construction Printing, Singapore. https://link.springer.com/book/10.1007/978-3-031-64269-2
+            </li>
+<li>Ye, J., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a>, Du, H., Li, M., &amp; Yu, J. (2022). Feasibility of Using Ultra-High Ductile Concrete to Print Self-reinforced Hollow Structures. In: Buswell, R., Blanco, A., Cavalaro, S., Kinnell, P. (Eds) Third RILEM International Conference on Concrete and Digital Fabrication. DC 2022. RILEM Bookseries, vol 37. Springer, Cham. https://doi.org/10.1007/978-3-031-06116-5_20
+            </li>
+<li><a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Li, M., Tan, M. J., &amp; Qian, S. (2019). Design 3D printing cementitious materials via Fuller Thompson theory and Marson-Percy model. In J. G. Sanjayan, A. Nazari, &amp; B. Nematollahi (Eds.), 3D Concrete Printing Technology, pp. 281-306. Elsevier.
+            </li>
+<li><a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Qian, S., He, L., Li, M., &amp; Tan, M. J. (2018). 3D printable high performance fiber reinforced cementitious composites for large-scale printing. Proceedings of the 3rd International Conference on Progress in Additive Manufacturing (Pro-AM 2018), 2018, pp. 19-24. https://doi.org/10.25341/D4B591
+            </li>
+<li>Lu, B., Li, M., Lao, W., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Qian, S., Tan, M.J., &amp; Leong, K.F., 2018. Effect of spray-based printing parameters on cementitious material distribution. In 2018 International Solid Freeform Fabrication Symposium. University of Texas at Austin, 2018, pp. 1989-2002.http://dx.doi.org/10.26153/tsw/17198
+            </li>
+<li>Lim, J. H., Li, M., &amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a> (2018). Effect of fiber reinforced polymer on mechanical performance of 3D printed cementitious material. Proceedings of the 3rd International Conference on Progress in Additive Manufacturing (Pro-AM 2018), 2018, pp. 44-49. https://doi.org/10.25341/D43G6T
+            </li>
+<li><a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Lu, B., Tan, M. J., &amp; Qian,
+            S. (2016). Rheology and printability of engineered cementitious composites - A literature review. Proceedings of the 2nd International Conference on Progress in Additive Manufacturing (Pro-AM 2016), 2016, pp. 427-432. https://hdl.handle.net/10356/84448
+            </li>
+</ol>
+<h2 id="journal-articles">Journal Articles [*Corresponding Author]</h2>
+<ol>
+<h3 id="year">2026</h3><li class="new26">Teng, F., Dou, C., Yu, J., Yang, M., & <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" target="_blank" rel="noopener">Weng, Y.</a> (2026). Sustainable strain-hardening cementitious composites using recycled biochar from wood waste for construction repair. <i>Journal of Building Engineering</i>, 133, p.117674. <a href="https://doi.org/10.1016/j.jobe.2026.117674" target="_blank" rel="noopener">https://doi.org/10.1016/j.jobe.2026.117674</a></li><li class="new26">Tong, W., Zhuang, Z., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" target="_blank" rel="noopener">Weng, Y.</a>, & Wu, J. (2026). Topology optimization for modular construction with multi-material, periodic, and demoldable units. <i>Engineering Structures</i>, 369, p.123848. <a href="https://doi.org/10.1016/j.engstruct.2026.123848" target="_blank" rel="noopener">https://doi.org/10.1016/j.engstruct.2026.123848</a></li><li class="new26">Li, J., Feng, Y., He, L., Chen, W., Xiong, L., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" target="_blank" rel="noopener">Weng, Y.</a>, Luo, X., & Hu, N. (2026). Lean fabrication of freeform concrete columns enabled by mechanics-guided formwork design and continuous material extrusion. <i>Journal of Building Engineering</i>, 131, p.117307. <a href="https://doi.org/10.1016/j.jobe.2026.117307" target="_blank" rel="noopener">https://doi.org/10.1016/j.jobe.2026.117307</a></li><li class="new26">Liu, N., Huang, W., Lam, S.C., Yi, Q., Dou, C., Tang, Y., Qin, S., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" target="_blank" rel="noopener">Weng, Y.</a>, Sun, F., & Qiu, J. (2026). Engineered living building material for low-energy construction on Mars. <i>Chem Circularity</i>, p.100120. <a href="https://doi.org/10.1016/j.checir.2026.100120" target="_blank" rel="noopener">https://doi.org/10.1016/j.checir.2026.100120</a></li><li class="new26">Mechtcherine, V., Muthukrishnan, S., Ivaniuk, E., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" target="_blank" rel="noopener">Weng, Y.</a>, Yu, J., Teng, F., Caron, J.F., Mesnil, R., Demont, L., Claßen, M., Bielak, J., Neef, T., & Reichardt, M. (2026). Concrete printing with textile reinforcement: Approaches, classification, and testing. <i>Cement and Concrete Research</i>, 208, p.108340. <a href="https://doi.org/10.1016/j.cemconres.2026.108340" target="_blank" rel="noopener">https://doi.org/10.1016/j.cemconres.2026.108340</a></li><li class="new26">Yang, M., Bidoia, J., Keita, E., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" target="_blank" rel="noopener">Weng, Y.</a>, & Roussel, N. (2026). Surface moisture and interlayer properties: Near-infrared spectroscopy measurements, microstructural approach and active control strategy. <i>Cement and Concrete Research</i>, 208, p.108331. <a href="https://doi.org/10.1016/j.cemconres.2026.108331" target="_blank" rel="noopener">https://doi.org/10.1016/j.cemconres.2026.108331</a></li><li class="new26">Zhang, P., Hou, J., Zhang, D., Wei, X., Tao, X., Jin, R., Zhao, E., Luo, H., Zhu, C., & <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" target="_blank" rel="noopener">Weng, Y.</a> (2026). Enhancing the fatigue behavior of fiber-reinforced concrete with a ternary multiscale hybrid fiber system and its damage evolution. <i>Journal of Building Engineering</i>, 130, p.117013. <a href="https://doi.org/10.1016/j.jobe.2026.117013" target="_blank" rel="noopener">https://doi.org/10.1016/j.jobe.2026.117013</a></li><li class="new26">Zhang, D., Guo, S., Jiang, J., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" target="_blank" rel="noopener">Weng, Y.</a>, Zhang, D., & Zhang, Z. (2026). A novel glycine-assisted one-step carbonation for vaterite production from steel slag and utilization of the leaching residue in cement. <i>Construction and Building Materials</i>, 532, p.146683. <a href="https://doi.org/10.1016/j.conbuildmat.2026.146683" target="_blank" rel="noopener">https://doi.org/10.1016/j.conbuildmat.2026.146683</a></li><li class="new26">Zhang, J., Han, S., Shi, J., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" target="_blank" rel="noopener">Weng, Y.</a>, Zhang, Y., Zhang, M., Hu, Y., & Wang, L. (2026). Multi-agent framework for expert-level Ground Penetrating Radar (GPR) image interpretation. <i>Measurement</i>, 276, p.121472. <a href="https://doi.org/10.1016/j.measurement.2026.121472" target="_blank" rel="noopener">https://doi.org/10.1016/j.measurement.2026.121472</a></li>
+<li>Zhang, D., Zhou, J., Hu, K., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Zhang, D., &amp; Ji, T. (2026). A novel elevated-temperature heat-absorbing aggregate for enhancing the high-temperature performance of ultra-high performance concrete. <i>Cement and Concrete Research</i>, 205, p.108231. <a href="https://doi.org/10.1016/j.cemconres.2026.108231" target="_blank" rel="noopener">https://doi.org/10.1016/j.cemconres.2026.108231</a></li>
+<li>Gao, Y., Hu, F., Chai, C., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a>, &amp; Li, H. (2026). Multi-agent framework for schema-guided reasoning and tool-augmented interaction with IFC models. Automation in Construction, 186, p.106888. https://doi.org/10.1016/j.autcon.2026.106888
+            </li>
+<li>Chen, B., Wang, X., Zhou, H., Jiang, S., &amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>. (2026). Uncertainty propagation in reinforcement bond performance of 3D-printed concrete via generative-augmented ensemble learning. In Structures, 87, p. 111577. https://doi.org/10.1016/j.istruc.2026.111577
+            </li>
+<li>Zhang, W., Liu, C., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Xue, T., &amp; Zhao, J. (2026). A differentiable material point method solver for the modeling, simulation and analysis of extrusion-flow process for 3D concrete printing. Additive Manufacturing, 119, p.105126. https://doi.org/10.1016/j.addma.2026.105126
+            </li>
+<li>Yu, J., Xue, S., Ye, J., Teng, F., Yang, M., Yu, J., Yang, Z., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a>, Dai, J.G., &amp; Mechtcherine V. (2026). Generative inverse design of sustainable concrete via global waste glass recycling. Resources, Conservation and Recycling, 227, p.108775. https://doi.org/10.1016/j.resconrec.2025.108775
+            </li>
+<li>Xu, F., Yu, J., Teng, F., Lin, X., Zhuang, Z.，&amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a> (2026). Application of Recycled Tile as Internal Curing Material in 3D-Printed Engineered Cementitious Composites. Journal of Building Engineering, p.114923. https://doi.org/10.1016/j.jobe.2025.114923j.cemconcomp.2025.106361
+            </li>
+<li>Teng, F., Yang, M., Yu, J., &amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a>, &amp; Mechtcherine, V. (2026). Multi-material 3D concrete printing: Automated hybrid reinforcements using textile and strain-hardening cementitious composites, Cement and Concrete Composites, 1165, p.106361. https://doi.org/10.1016/j.cemconcomp.2025.106361
+            </li>
+<h3 id="year">2025</h3>
+<li>Zhang, J., Han, S., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Hu, Y., Zhang, M., Cheng, M., &amp; Zhang, G., 2025. Large language model-driven framework for inertial measurement unit-based worker activity recognition. Automation in Construction, 180, p.106594. https://doi.org/10.1016/j.autcon.2025.106594
+            </li>
+<li>Tong, W., Zhai, X., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a>, &amp; Wu, J. (2025). Process simulation-informed topology optimization for formwork-based concrete casting. Structural and Multidisciplinary Optimization, 68(8), pp.1-27. https://doi.org/10.1007/s00158-025-04084-x
+            </li>
+<li>Du, S., Du, M., Gao, Y., Yang, M., Hu, F., &amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y*.</a> (2025). Optimized motion planning for mobile robots in dynamic construction environments with low-feature mapping and pose-based positioning. Automation in Construction, 177, p.106334. https://doi.org/10.1016/j.autcon.2025.106334
+            </li>
+<li>Tong, W., Wu, J., &amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y*.</a> (2025). Topology optimization to eliminate cavities and internal supports in AM-produced formwork for functional structure fabrication. Structural and Multidisciplinary Optimization, 68(4), pp.1-23. https://doi.org/10.1007/s00158-025-04002-1
+            </li>
+<li>Yang, G.,  <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>,  Tian, J. &amp; Yang, Z. (2025). 3D printing towards cost-effective design of composite UHPFRC beams: Effects of fiber distribution and orientation on flexural performances and failure mode transition. Engineering Structures, 336, p.120486. https://doi.org/10.1016/j.engstruct.2025.120486
+            </li>
+<li>Ruan, K., Peng, Y.,  &amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Y., Zhou, L. and Xiong, Y. (2025). Rotatory additive manufacturing of grid-stiffened continuous fiber-reinforced polymer tubular structures. Composites Part A: Applied Science and Manufacturing, p.108896. https://doi.org/10.1016/j.compositesa.2025.108896
+            </li>
+<li>Teng, F., Xu, F., Yang, M., Yu, J., Zhang, D., &amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a> (2025). Development of Sustainable Strain-hardening Cementitious Composites Containing Diatomite for 3D Printing, Journal of Building Engineering, 103, 112170. https://doi.org/10.1016/j.jobe.2025.112170
+            </li>
+<li>Yu, J., Teng, F., Ye, J., Zhang, D., Yu, K., Yu, J., Dai, J.G., &amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a>. (2025). Size-dependent model to predict the flexural strength of 3D printed engineered cementitious composites beams. Construction and Building Materials, 462, p.139994. https://doi.org/10.1016/j.conbuildmat.2025.139994
+            </li>
+<li>Yu, J., Xu, F., Zhang, H., Ye, J., Yu, J., Dai, J.G., &amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a> (2025). Leveraging incinerator bottom ash for mitigating early age shrinkage in 3D printed engineered cementitious composites. Cement and Concrete Composites, 157, 105933. https://doi.org/10.1016/j.cemconcomp.2025.105933
+            </li>
+<li>Ye, J., Uddin, M.N., Yu, J., Xu, T., Zhan, Y., Zhang, D., &amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a> (2025). A data-driven approach to predicting multifactor-influenced flexural size effect and fracture behaviors of concrete. Engineering Fracture Mechanics, 315, 110794. https://doi.org/10.1016/j.engfracmech.2024.110794
+            </li>
+<li>Zhang, D., Jiang, J., Zhou, J.,<a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Lan, J., Zhang, P. &amp; Wang, D., 2025. Aqueous carbonation of steel slag with different CO2 concentration for the application of supplementary cementitious materials. Sustainable Chemistry and Pharmacy, 48, p.102239. https://doi.org/10.1016/j.scp.2025.102239
+            </li>
+<li>Win, T.T., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, &amp; Prasittisopin, L., 2025. Effect of steel and polypropylene fiber reinforcement on mitigating conversion effects in calcium aluminate cement at varying curing temperatures. Ain Shams Engineering Journal, 16(11), p.103680. https://doi.org/10.1016/j.asej.2025.103680
+            </li>
+<li>Dong, H., Zhang, C., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Wang, T., Yang, S., Ma, S. &amp; Chen, Y. (2025). Investigating the anti-ageing property of SBS copolymer modified bitumen incorporating surface organic layered double hydroxides. Construction and Building Materials, 463, p.140034. https://doi.org/10.1016/j.conbuildmat.2025.140034</li>
+<h3 id="year">2024</h3>
+<li>Dong, H., Zhang, C., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Wang T., Xu, S, Ma, S., Yang, S., &amp; Yu Chen. (2024). A novel application of industrial waste bischofite for the anti-aging property of asphalt: Synthesis of organic layered double hydroxide and performance evaluation. Journal of Cleaner Production, 483, 144321. https://doi.org/10.1016/j.jclepro.2024.144321
+            </li>
+<li>Zhang, Dong, Zhou, J., Sun, Q., Ji, T., Liang, Y., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Lan, J., &amp; Wu, X. (2024). Mechanical properties and early-age shrinkage of ultra-high performance concrete mortar with recycled fine aggregate. Journal of Building Engineering, 98, 111254. https://doi.org/10.1016/j.jobe.2024.111254
+            </li>
+<li>Zhuang Z, Xu F., Ye J., Tong W., Chen Z., &amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a> (2024). A 262-line Matlab code for the level set topology optimization based on the estimated gradient field in the body-fitted mesh. Structural and Multidisciplinary Optimization, 67(9), 171. https://doi.org/10.1007/s00158-024-03891-y
+            </li>
+<li>Zhuang Z, Liu T, Tong W, Xu F, &amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a> (2024). Enhancing topology optimization with colored body-fitted mesh using adaptive filter, dual re-meshing strategy, and OOP programming paradigm. Computer Methods in Applied Mechanics and Engineering. 432, 117350. https://doi.org/10.1016/j.cma.2024.117350
+            </li>
+<li>Wang, X., Du, L., Liu, Z., Li, M., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Liu, Z., Tay, Y.W., Fan, Z., Wong, T.N., &amp; Tan, M.J. (2024). 3D Cementitious composites printing with pretreated recycled crumb rubber: mechanical and acoustic insulation properties. Virtual and Physical Prototyping. 19(1), e2399787. https://doi.org/10.1080/17452759.2024.2399787
+            </li>
+<li>Ye, J., Zhuang, Z., Teng, F., Yu, J., Zhang, D., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a>, &amp; Mechtcherine, V. (2024). Comparative environmental assessment of 3D concrete printing with engineered cementitious composites. Virtual and Physical Prototyping, 19(1), e2369249. https://doi.org/10.1080/17452759.2024.2369249
+            </li>
+<li>Teng, F., Ye, J., Yu, J., Li, H., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a>, &amp; Mechtcherine, V. (2024). Development of strain-hardening cementitious composites (SHCC) as bonding materials to enhance interlayer and flexural performance of 3D printed concrete. Cement and Concrete Composites, 152, [105657]. https://doi.org/10.1016/j.cemconcomp.2024.105657
+            </li>
+<li>Du, S., Teng, F., Zhuang, Z., Li, M., Li, H., &amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a> (2024). A BIM-Enabled Robot Control System for Automated Integration between Rebar Reinforcement and 3D Concrete Printing. Virtual and Physical Prototyping. 19(1). https://doi.org/10.1080/17452759.2024.2332423
+            </li>
+<li>Ye, J., Yang, M., Yu, J., Dai, Y., Yin, B., &amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a> (2024). Size effect on flexural and fracture behaviors of 3D printed engineered cementitious composites: Experimental and numerical studies. 298, [117062]. Engineering Structures. https://doi.org/10.1016/j.engstruct.2023.117062
+            </li>
+<li>Zhuang, Z., Xu, F., Ye, J., Hu, N., Jiang, L., &amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a> (2024). A Comprehensive Review of Sustainable Materials and Toolpath Optimization in 3D Concrete Printing. npj Materials Sustainability. 2 [12]. https://doi.org/10.1038/s44296-024-00017-9
+            </li>
+<li>Zhuang, Z., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Xie, Y. M., Wang, C., Zhang, X., &amp; Zhou, S. (2024). A node moving-based structural topology optimization method in the body-fitted mesh. Computer Methods in Applied Mechanics and Engineering, 419, 116663. https://doi.org/10.1016/j.cma.2023.116663
+            </li>
+<li>Zhu, X., Zhang, M., Shi, J., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Yalçınkaya, Ç., &amp; Šavija, B. (2024). Improving mechanical properties and sustainability of high-strength engineered cementitious composites (ECC) using diatomite. Materials and Structures, 57(1). 1-19. https://doi.org/10.1617/s11527-023-02283-w
+            </li>
+<li>Zhang, D., Jiang, J., Zhang, Z., Fang, L., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Chen, L. and Wang, D., 2024. Comparative analysis of sulfate resistance between seawater sea sand concrete and freshwater desalted sea sand concrete under different exposure environments. Construction and Building Materials, 416, p.135146. https://doi.org/10.1016/j.conbuildmat.2024.135146
+            </li>
+<h3 id="year">2023</h3>
+<li>Teng, F., Li, M., Zhang, D., Li, H., &amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a> (2023). BIM-enabled collaborative-robots 3D concrete printing to construct MiC with reinforcement. HKIE Transaction. 30(1), 106-115. https://doi.org/10.33430/V30N1THIE-2022-0023
+            </li>
+<li>Wang, Q.C., Yu, S.N., Chen, Z.X., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Xue, J. and Liu, X., 2023. Promoting additive construction in fast-developing areas: A Q-Methodology analysis of stakeholder perspectives on policy mixes. Developments in the Built Environment, 16, [100271]. https://doi.org/10.1016/j.dibe.2023.100271</li>
+<li>Li, M., Zhang, D., Wong, T.N, &amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a> (2023). Modelling and experimental investigation of fiber orientation in cast and 3D-printed cementitious composites. 2(3), [1603]. Mater Sci Add Manuf. https://doi.org/10.36922/msam.1603
+            </li>
+<li>Ye, J., Teng F., Yu, J., Yu, S., Du, H., Zhang, D., &amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a> (2023). Development of 3D printable engineered cementitious composites with incineration bottom ash (IBA) for sustainable and digital construction. Journal of Cleaner Production, 422, [138639]. https://doi.org/10.1016/j.jclepro.2023.138639
+            </li>
+<li>Ye, J., Yu, J., Yu, J., Yu, K., Wang, Y., &amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a> (2023). Tensile size effect of engineered cementitious composites (ECC): Experimental and theoretical investigations. Construction and Building Materials, 402, [133053]. https://doi.org/10.1016/j.conbuildmat.2023.133053
+            </li>
+<li>Yu, J., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>,  Yu, J., Chen, W., Lu, S.,  &amp;  Yu, K. (2023). Generative AI for performance-based design of engineered cementitious composite. Composites Part B:Engineering. https://doi.org/10.1016/j.compositesb.2023.110993
+            </li>
+<li>Yu, J., Yu, K., Ye, J., Yu, J., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, &amp;  Wang, Y. (2023). Probabilistic-based investigation on tensile behavior of engineered cementitious composites (ECC): a macro-scale stochastic model. Construction and Building Materials. 404, [133286]. https://doi.org/10.1016/j.conbuildmat.2023.133286
+            </li>
+<li>Sun, G., Wang, Z., Yu, C., Qian, X., Chen, R., Zhou, X., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Song, Y. &amp; Ruan, S. (2023). Properties and microstructures of 3D printable sulphoaluminate cement concrete containing industrial by-products and nano clay. Journal of Building Engineering, 73, [106839]. https://doi.org/10.1016/j.jobe.2023.106839
+            </li>
+<h3 id="year">2022</h3>
+<li>Li, M., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a>, Liu, Z., Zhang, D., &amp; Wong, T.N. (2022). Optimizing of chemical admixtures for 3D printable cementitious materials by central composite design. Mater Sci Add Manuf, 1(3), [16]. https://doi.org/10.18063/msam.v1i3.16
+            </li>
+<li>Zhang, D., Tu, H., Li, Y., &amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>
+                (2022). Effect of fiber content and fiber length on the dynamic compressive properties of
+                strain-hardening ultra-high performance concrete. Construction and Building Materials, 328, [127024].
+                https://doi.org/10.1016/j.conbuildmat.2022.127024
+            </li>
+<li>Zhang, D., Chen, B., Wu, X., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>,
+                &amp; Li, Y. (2022). Effect of polymer fibers on pore pressure
+                development and explosive spalling of ultra-high performance concrete at elevated temperature. Archives
+                of Civil and Mechanical Engineering, 22(4), [187]. https://doi.org/10.1007/s43452-022-00520-7
+            </li>
+<li>Zhang, P., Hu, J., Yu, J., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, &amp;
+                Zhang, D. (2022). Enhancing mechanical properties of engineering
+                cementitious composite by defoamer. Construction and Building Materials, 339, [127670].
+                https://doi.org/10.1016/j.conbuildmat.2022.127670
+            </li>
+<li>Kong, Y., Song, Y., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>,
+                Kurumisawa, K., Yan, D., Zhou, X., Wang, S., &amp; Ruan, S. (2022). Influences of CO2-cured cement powders on hydration of cement paste. Greenhouse Gases: Science
+                and Technology. https://doi.org/10.1002/ghg.2141
+            </li>
+<li>Li, H., Tu, H., &amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a> (2022).
+                Investigation on the quasi-static mechanical properties and dynamic
+                compressive behaviors of ultra-high performance concrete with crumbed rubber powders. Materials and
+                Structures/Materiaux et Constructions, 55(3), [104]. https://doi.org/10.1617/s11527-022-01904-0
+            </li>
+<h3 id="year">2021</h3>
+<li>Khajavi, S. H., Tetik, M., Mohite, A., Peltokorpi, A., Li, M., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, &amp; Holmström, J. (2021).
+                Additive manufacturing in the construction industry: The comparative competitiveness of 3d concrete
+                printing. Applied Sciences (Switzerland), 11(9), [3865]. https://doi.org/10.3390/app11093865
+            </li>
+<li>Zhang, D., Zhang, Y., Dasari, A., Tan, K. H., &amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a> (2021). Effect of spatial
+                distribution of
+                polymer fibers on preventing spalling of UHPC at high temperatures. Cement and Concrete Research, 140,
+                [106281]. https://doi.org/10.1016/j.cemconres.2020.106281
+            </li>
+<li><a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Mohamed, N. A. N., Lee, B.
+                J. S., Gan, N. J. H., Li, M., Jen Tan, M., Li, H., &amp; Qian, S.
+                (2021). Extracting BIM Information for Lattice Toolpath Planning in Digital Concrete Printing with
+                Developed Dynamo Script: A Case Study. Journal of Computing in Civil Engineering, 35(3), 05021001.
+            </li>
+<li><a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Li, M., Zhang, D., Tan, M.
+                J., &amp; Qian, S. (2021). Investigation of interlayer adhesion of 3D
+                printable cementitious material from the aspect of printing process. Cement and Concrete Research, 143,
+                [106386]. https://doi.org/10.1016/j.cemconres.2021.106386
+            </li>
+<li>Zhang, Z., Liu, S., Yang, F., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>,
+                &amp; Qian, S. (2021). Sustainable high strength, high ductility
+                engineered cementitious composites (ECC) with substitution of cement by rice husk ash. Journal of
+                Cleaner Production, 317, [128379]. https://doi.org/doi.org/10.1016/j.jclepro.2021.128379
+            </li>
+<li><a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Li, M., Wong, T. N., &amp; Tan,
+                M. J. (2021). Synchronized concrete and bonding agent deposition
+                system for interlayer bond strength enhancement in 3D concrete printing. Automation in Construction,
+                123, [103546]. https://doi.org/10.1016/j.autcon.2020.103546
+            </li>
+<h3 id="year">2020</h3>
+<li>Lim, J. H., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.*</a>, &amp; Pham, Q. C.
+                (2020). 3D printing of curved concrete surfaces using Adaptable
+                Membrane Formwork. Construction and Building Materials, 232, [117075].
+                https://doi.org/10.1016/j.conbuildmat.2019.117075
+            </li>
+<li><a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Li, M., Ruan, S., Wong, T.
+                N., Tan, M. J., Ow Yeong, K. L., &amp; Qian, S. (2020). Comparative
+                economic, environmental and productivity assessment of a concrete bathroom unit fabricated through 3D
+                printing and a precast approach. Journal of Cleaner Production, 261, [121245].
+                https://doi.org/10.1016/j.jclepro.2020.121245
+            </li>
+<li>Zhang, D., Tan, K. H., Dasari, A., &amp; <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng,
+                Y.</a> (2020). Effect of natural fibers on thermal spalling
+                resistance of ultra-high performance concrete. Cement and Concrete Composites, 109, [103512].
+                https://doi.org/10.1016/j.cemconcomp.2020.103512
+            </li>
+<li>Ruan, S., Zhu, W., Yang, E. H., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng,
+                Y.</a>, &amp; Unluer, C. (2020). Improvement of the performance and
+                microstructural development of alkali-activated slag blends. Construction and Building Materials, 261,
+                [120017]. https://doi.org/10.1016/j.conbuildmat.2020.120017
+            </li>
+<li>Liu, Z., Li, M., Weng, Y., Qian, Y., Wong, T. N., &amp; Tan, M. J. (2020). Modelling and parameter
+                optimization for filament deformation in 3D cementitious material printing using support vector machine.
+                Composites Part B: Engineering, 193, [108018]. https://doi.org/10.1016/j.compositesb.2020.108018
+            </li>
+<li>Lu, B., Zhu, W., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Liu, Z.,
+                Yang, E. H., Leong, K. F., Tan, M. J., Wong, T. N., &amp; Qian, S.
+                (2020). Study of MgO-activated slag as a cementless material for sustainable spray-based 3D printing.
+                Journal of Cleaner Production, 258, [120671]. https://doi.org/10.1016/j.jclepro.2020.120671
+            </li>
+<h3 id="year">2019</h3>
+<li>Lu, B., Qian, Y., Li, M., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>,
+                Leong, K. F., Tan, M. J., &amp; Qian, S. (2019). Designing spray-based
+                3D printable cementitious materials with fly ash cenosphere and air entraining agent. Construction and
+                Building Materials, 211, 1073-1084. https://doi.org/10.1016/j.conbuildmat.2019.03.186
+            </li>
+<li><a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Ruan, S., Li, M., Mo, L.,
+                Unluer, C., Tan, M. J., &amp; Qian, S. (2019). Feasibility study on
+                sustainable magnesium potassium phosphate cement paste for 3D printing. Construction and Building
+                Materials, 221, 595-603. https://doi.org/10.1016/j.conbuildmat.2019.05.053
+            </li>
+<li>Liu, Z., Li, M., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Wong, T.
+                N., &amp; Tan, M. J. (2019). Mixture Design Approach to optimize the
+                rheological properties of the material used in 3D cementitious material printing. Construction and
+                Building Materials, 198, 245-255. https://doi.org/10.1016/j.conbuildmat.2018.11.252
+            </li>
+<li><a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Li, M., Liu, Z., Lao, W.,
+                Lu, B., Zhang, D., &amp; Tan, M. J. (2019). Printability and fire
+                performance of a developed 3D printable fibre reinforced cementitious composites under elevated
+                temperatures. Virtual and Physical Prototyping, 14(3), 284-292.
+                https://doi.org/10.1080/17452759.2018.1555046
+            </li>
+<li>Ruan, S., Qiu, J., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Yang, Y.,
+                Yang, E. H., Chu, J., &amp; Unluer, C. (2019). The use of microbial
+                induced carbonate precipitation in healing cracks within reactive magnesia cement-based blends. Cement
+                and Concrete Research, 115, 176-188. https://doi.org/10.1016/j.cemconres.2018.10.018
+            </li>
+<li>Lu, B., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Li, M., Qian, Y.,
+                Leong, K. F., Tan, M. J., &amp; Qian, S. (2019). A systematical review
+                of 3D printable cementitious materials. Construction and Building Materials, 207, 477-490.
+                https://doi.org/10.1016/j.conbuildmat.2019.02.144
+            </li>
+<li>Zhang, Z., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Ding, Y., &amp; Qian,
+                S. (2019). Use of genetically modified bacteria to repair cracks
+                in concrete. Materials, 12(23), [3912]. https://doi.org/10.3390/ma12233912
+            </li>
+<li>Sun, L., Wang, T. X., Chen, H. M., Salvekar, A. V., Naveen, B. S., Xu, Q., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Guo, X., Chen, Y.,
+                &amp; Huang, W. M. (2019). A brief review of the shape memory phenomena in polymers and their typical sensor
+                applications. Polymers, 11(6), [1049]. https://doi.org/10.3390/polym11061049
+            </li>
+<h3 id="year">2018</h3>
+<li><a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Li, M., Tan, M. J., &amp; Qian,
+                S. (2018). Design 3D printing cementitious materials via Fuller
+                Thompson theory and Marson-Percy model. Construction and Building Materials, 163, 600-610.
+                https://doi.org/10.1016/j.conbuildmat.2017.12.112
+            </li>
+<li><a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng, Y.</a>, Lu, B., Li, M., Liu, Z.,
+                Tan, M. J., &amp; Qian, S. (2018). Empirical models to predict
+                rheological properties of fiber reinforced cementitious composites for 3D printing. Construction and
+                Building Materials, 189, 676-685. https://doi.org/10.1016/j.conbuildmat.2018.09.039
+            </li>
+<li>Zhang, X., Li, M., Lim, J. H., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng,
+                Y.</a>, Tay, Y. W. D., Pham, H., &amp; Pham, Q. C. (2018). Large-scale 3D
+                printing by a team of mobile robots. Automation in Construction, 95, 98-106.
+                https://doi.org/10.1016/j.autcon.2018.08.004
+            </li>
+<h3 id="year">2016</h3>
+<li>Wang, T., Aw, J. E., Salvekar, A. V., <a href="https://research.polyu.edu.hk/en/persons/yiwei-weng" rel="noopener" target="_blank">Weng,
+                Y.</a>, &amp; Huang, W. (2016). Advanced shape memory technology for
+                product design, manufacturing and recycling. Materials China, 35(8), 613-621.
+                https://doi.org/10.7502/j.issn.1674-3962.2016.08.08
+            </li>
+</ol>
+</div></div></section><section class="view" id="v-team" hidden><div class="wrap"><div class="vhead"><p class="eyebrow">People</p><h1>Team members and alumni</h1></div><div class="prose prose-team">
+<h2 id="postdoc">Postdoc</h2>
+<p>
+
+<p>
+<table class="team_member">
+<tr>
+<td class="team_photo"><img alt="" loading="lazy" src="assets/img/GaoY.jpg"/></td>
+<td><a href="https://scholar.google.com/citations?user=_KZt11IAAAAJ&amp;hl=zh-CN" rel="noopener" target="_blank"><strong>Dr. GAO Yan</strong> (2024-Present)</a><br/>
+<span>Education:</span><br/>
+<span> Ph.D., Cardiff University</span><br/>
+<span> MSc., University of Sheffield</span><br/>
+<span> MEng., China University of Petroleum</span><br/>
+<span> BEng., North China Electric Power University</span><br/>
+</td>
+</tr>
+</table>
+</p>
+<h2 id="phd">Ph.D.</h2>
+<p>
+<table class="team_member">
+<tr>
+<td class="team_photo"><img alt="" loading="lazy" src="assets/img/FTeng.jpg"/></td>
+<td><strong>TENG Fei</strong> (2022-Present, former Research Assistant)<br/>
+<span>Education:</span><br/>
+<span> MEng., Southeast University</span><br/>
+<span> BEng., Southeast University</span><br/></td>
+</tr>
+</table>
+</p>
+<p>
+<table class="team_member">
+<tr>
+<td class="team_photo"><img alt="" loading="lazy" src="assets/img/JYu.jpg"/></td>
+<td><strong>YU Jie</strong> (2022-Present)<br/>
+<span>Education:</span><br/>
+<span> Joint Program with Tongji University </span><br/>
+<span> BEng., Tongji University</span><br/></td>
+</tr>
+</table>
+</p>
+<p>
+<table class="team_member">
+<tr>
+<td class="team_photo"><img alt="" loading="lazy" src="assets/img/WTong.jpg"/></td>
+<td><strong>TONG Wei</strong> (2023-Present)<br/>
+<span>Education:</span><br/>
+<span> M.S., The University of Sydney (Dean's honour roll)</span><br/>
+<span> BEng., University of Tasmania (First class honour)</span><br/>
+<span> BEng., Xi'an University of Science and Technology (1/65)</span><br/>
+</td>
+</tr>
+</table>
+</p>
+<p>
+<table class="team_member">
+<tr>
+<td class="team_photo"><img alt="" loading="lazy" src="assets/img/SDu.jpg"/></td>
+<td><strong>DU Song</strong> (2023-Present, former Research Assistant)<br/>
+<span>Education:</span><br/>
+<span> MEng., Jilin University (Top 10%)</span><br/>
+<span> BEng., Zhengzhou University of Light Industry (1/112)</span><br/></td>
+</tr>
+</table>
+</p>
+<p>
+<table class="team_member">
+<tr>
+<td class="team_photo"><img alt="" loading="lazy" src="assets/img/RuanKC.jpg"/></td>
+<td><strong>RUAN Kaicheng</strong> (2024-Present)<br/>
+<span>Education:</span><br/>
+<span> MSc., University of Macau</span><br/>
+<span> BEng., Shenzhen University</span><br/></td>
+</tr>
+</table>
+</p>
+<p>
+<table class="team_member">
+<tr>
+<td class="team_photo"><img alt="" loading="lazy" src="assets/img/YangMX.jpg"/></td>
+<td><strong>YANG Minxin</strong> (2024-Present, former Research Assistant)<br/>
+<span>Education:</span><br/>
+<span> MEng, Tian Jin University</span><br/>
+<span> BEng., Tian Jin University (3/63)</span><br/>
+</td></tr>
+</table>
+</p>
+<p>
+<table class="team_member">
+<tr>
+<td class="team_photo"><img alt="" loading="lazy" src="assets/img/HuFJ.jpg"/></td>
+<td><strong>HU Fuji</strong> (2025-Present, former Research Assistant)<br/>
+<span>Education:</span><br/>
+<span> MSc, The Hong Kong Polytechnic Univeristy</span><br/>
+<span> BEng, Guangdong University of Technology</span><br/>
+</td></tr>
+</table>
+</p>
+<p>
+<table class="team_member">
+<tr>
+<td class="team_photo"><img alt="" loading="lazy" src="assets/img/ZhengQ.jpg"/></td>
+<td><strong>ZHENG Qian</strong> (2025-Present)<br/>
+<span>Education:</span><br/>
+<span> MEng, Beijing University of Aeronautics and Astronautics</span><br/>
+<span> BEng., China University of Geosciences</span><br/></td>
+</tr>
+</table>
+</p>
+<p>
+<table class="team_member">
+<tr>
+<td class="team_photo"><img alt="" loading="lazy" src="assets/img/LinYS.jpg"/></td>
+<td><strong>LIN Yangsheng</strong> (2026-Present, former Research Assistant)<br/>
+<span>Education:</span><br/>
+<span> MEng, South China University of Technology</span><br/>
+<span> BEng, South China University of Technology</span><br/>
+</td></tr>
+</table>
+</p>
+<p>
+<table class="team_member">
+<tr>
+<td class="team_photo"><img alt="" loading="lazy" src="assets/img/DouCY.jpg"/></td>
+<td><strong>DOU Chaoyu</strong> (2026-Present, former Research Assistant)<br/>
+<span>Education:</span><br/>
+<span> MEng, Hebei University of Technology</span><br/>
+<span> BEng., Hebei University of Technology</span><br/></td>
+</tr>
+</table>
+</p>
+
+<h2 id="Research Assistant">Research Assistant</h2>
+
+
+
+<h2 id="alumni">Alumni</h2>
+<br/><strong>Postdoctoral Fellow</strong>
+<br/>Dr. ZHANG Jiawen (now -&gt; Project Researcher, The University of Tokyo)
+        <br/>Dr. DING Weijian (now -&gt; Lecturer, Shenzhen University of Information Technology)
+        <br/>Dr. XU Fengming (now -&gt; Lecturer, RMIT, Australia)
+        <br/>Dr. ZHUANG Zicheng (now -&gt; 国家高层次人才，河海大学)
+        <br/>Dr. YE Junhong (now -&gt; Associate Professor at Southwest Jiaotong University)<br/>
+<br/><strong>Master with thesis</strong>
+<br/><strong>2025-2026：</strong> HUANG Jiawen
+        <br/><strong>2024-2025：</strong> LI Qian (now, PhD in The University of Albert), WANG Tingya (Research Assistant, HK-CityU), LI Chuqi (Now, engineer in IC, HK-PolyU)
+        <br/><strong>2023-2024：</strong> XIE Chenxing<br/>
+<br/><strong>Research Assistant</strong>
+<br/><strong>2023-2024：</strong> FENG Zhaorong -&gt; PhD in City University of Hong Kong
+        <br/><strong>2023：</strong> FAN Zixian -&gt; join the BYD Auto Co., Ltd 
+        <br/><strong>2023：</strong> MD Nasir Uddinm -&gt; PhD in Texas State University<br/>
+<br/><strong>STEM Intern, Funded by ITC</strong>
+<br/><strong>2024：</strong> YEUNG Tsz Wan Karen
+        <br/><strong>2023：</strong>ZHOU Yixuan <br/>
+<br/><strong>Student Assistant</strong>
+<br/><strong>2022-2023：</strong> FENG Zhaorong, ZHENG Wen Vikki, LIU Shangyi<br/>
+<br/><strong>FYP</strong>
+<br/><strong>2025-2026：</strong> CHAN Chun Wang, KO Cheuk Fung, KWOK Chun Yam, LAI Ki On, CHAN Tsz Hin
+        <br/><strong>2024-2025：</strong> CHAN Ho Kong Mike, CHIU Tsz Hei, FU Tsz Hang, LAU Yuen, LUK Sau Yi, TANG Clayton, WONG Suet Yee Joey, YONG Haochen
+        <br/><strong>2023-2024：</strong> CHEN Fuyu, HUI Ka Lam, LIU Shangyi, LIU Ziyan, ANG Ziting, LEUNG Ka Wing, TANG Hoi Fai
+        <br/><strong>2022-2023：</strong> CHEUNG Chi Kit, CHENG Zing, LAI Man Chung, NG Sing Hung, YIP Ming Yip, CHEUNG Cheuk Hin, DING Yutong, HO Lok Hei, LEE Lam Hoi
+        <br/><strong>2021-2022：</strong> FUNG Yu, WONG Chak Fu
+    </p></div></div></section><section class="view" id="v-lab" hidden><div class="wrap"><div class="vhead"><p class="eyebrow">Facilities</p><h1>PolyU Digital Construction Laboratory</h1></div><div class="struct struct-lab"><p class="vlead">16 key items of equipment for robotic fabrication, digital printing, sensing and testing.</p><nav class="chips"><a class="chip" href="#lg-0">Robotic platforms <span>6</span></a><a class="chip" href="#lg-1">Printing &amp; fabrication <span>4</span></a><a class="chip" href="#lg-2">Sensing &amp; mixed reality <span>4</span></a><a class="chip" href="#lg-3">Materials testing <span>2</span></a></nav><h2 class="cat" id="lg-0">Robotic platforms</h2><div class="eq-grid"><article class="eq"><div class="eq-img n1"><button class="ph" data-src="assets/img/AGV-robot.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/AGV-robot.jpg" alt="Composite Robot"></button></div><div class="eq-b"><h3>Composite Robot</h3><ul><li>AGV payload 55kg, equipped with 32 Beams Lidar</li><li>Robot arm payload 10kg, 1m working area</li></ul></div></article><article class="eq"><div class="eq-img n1"><button class="ph" data-src="assets/img/IRB2600_1.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/IRB2600_1.jpg" alt="Robot Arm with a ROS control platform"></button></div><div class="eq-b"><h3>Robot Arm with a ROS control platform</h3><ul><li>payload 12kg, 1.65m working area</li></ul></div></article><article class="eq"><div class="eq-img n1"><button class="ph" data-src="assets/img/songling-agv.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/songling-agv.jpg" alt="Scout Mini AGV"></button></div><div class="eq-b"><h3>Scout Mini AGV</h3></div></article><article class="eq"><div class="eq-img n1"><button class="ph" data-src="assets/img/ufactory_robot.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/ufactory_robot.jpg" alt="Small-scale Robot"></button></div><div class="eq-b"><h3>Small-scale Robot</h3><ul><li>payload 5kg, 500 mm working area</li></ul></div></article><article class="eq"><div class="eq-img n1"><button class="ph" data-src="assets/img/ATI_Net_F_T_System.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/ATI_Net_F_T_System.jpg" alt="Network F/T sensor"></button></div><div class="eq-b"><h3>Network F/T sensor</h3></div></article><article class="eq"><div class="eq-img n1"><button class="ph" data-src="assets/img/Gripper.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/Gripper.jpg" alt="Servo-electric gripper"></button></div><div class="eq-b"><h3>Servo-electric gripper</h3></div></article></div><h2 class="cat" id="lg-1">Printing &amp; fabrication</h2><div class="eq-grid"><article class="eq"><div class="eq-img n1"><button class="ph" data-src="assets/img/Polymer_printer.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/Polymer_printer.jpg" alt="Polymer 3D Printer"></button></div><div class="eq-b"><h3>Polymer 3D Printer</h3></div></article><article class="eq"><div class="eq-img n1"><button class="ph" data-src="assets/img/Gantry.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/Gantry.jpg" alt="Self-desgined and assembled Gantry Printer with the Klipper3D control system"></button></div><div class="eq-b"><h3>Self-desgined and assembled Gantry Printer with the Klipper3D control system</h3></div></article><article class="eq"><div class="eq-img n2"><button class="ph" data-src="assets/img/PFT_swing_L.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/PFT_swing_L.jpg" alt="Concrete Pump"></button><button class="ph" data-src="assets/img/pft-small-pump.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/pft-small-pump.jpg" alt="Concrete Pump"></button></div><div class="eq-b"><h3>Concrete Pump</h3></div></article><article class="eq"><div class="eq-img n1"><button class="ph" data-src="assets/img/Laser_cutter.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/Laser_cutter.jpg" alt="Laser cutter"></button></div><div class="eq-b"><h3>Laser cutter</h3><ul><li>xtool p2 55w laser cutter</li></ul></div></article></div><h2 class="cat" id="lg-2">Sensing &amp; mixed reality</h2><div class="eq-grid"><article class="eq"><div class="eq-img n1"><button class="ph" data-src="assets/img/NIR.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/NIR.jpg" alt="NIR"></button></div><div class="eq-b"><h3>NIR</h3></div></article><article class="eq"><div class="eq-img n1"><button class="ph" data-src="assets/img/Infra-red-camera.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/Infra-red-camera.jpg" alt="Infra-red camera"></button></div><div class="eq-b"><h3>Infra-red camera</h3></div></article><article class="eq"><div class="eq-img n1"><button class="ph" data-src="assets/img/apple-vision-pro.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/apple-vision-pro.jpg" alt="Apple Vision Pro"></button></div><div class="eq-b"><h3>Apple Vision Pro</h3></div></article><article class="eq"><div class="eq-img n1"><button class="ph" data-src="assets/img/camera.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/camera.jpg" alt="Camera"></button></div><div class="eq-b"><h3>Camera</h3><ul><li>Kinect 2 and RealSense</li></ul></div></article></div><h2 class="cat" id="lg-3">Materials testing</h2><div class="eq-grid"><article class="eq"><div class="eq-img n1"><button class="ph" data-src="assets/img/Vicat.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/Vicat.jpg" alt="Material Testing, Vicat"></button></div><div class="eq-b"><h3>Material Testing, Vicat</h3></div></article><article class="eq"><div class="eq-img n1"><button class="ph" data-src="assets/img/Mechanical_Test.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/Mechanical_Test.jpg" alt="Mechanical Testing"></button></div><div class="eq-b"><h3>Mechanical Testing</h3></div></article></div></div></div></section><section class="view" id="v-news" hidden><div class="wrap"><div class="vhead"><p class="eyebrow">News</p><h1>Openings, press coverage, honours and activities</h1></div><div class="struct struct-news"><nav class="chips top"><a class="chip" href="#n-open">Openings</a><a class="chip" href="#n-honours">Honours &amp; awards</a><a class="chip" href="#n-press">Media &amp; press</a><a class="chip" href="#n-act">Activities</a></nav><section class="nsec" id="n-open"><h2 class="cat">Openings</h2><div class="open-g"><div class="open-c"><b>Research Assistant</b><p>Multiple Research Assistant positions are available. Please feel free to contact us for more information.</p><a class="btn primary" href="mailto:yiwei.weng@polyu.edu.hk">Email Prof. Weng</a></div><div class="open-c"><b>Ph.D. candidates</b><p>PolyU Digital Construction research group at The Hong Kong Polytechnic University is looking for Ph.D. candidates.</p><a class="btn primary" href="#" data-doc="phd">View advertisement</a></div><div class="open-c"><b>Postdoctoral candidates</b><p>PolyU Digital Construction research group at The Hong Kong Polytechnic University is looking for Postdoctoral candidates.</p><a class="btn primary" href="#" data-doc="postdoc">View advertisement</a></div></div><p class="small">Contact: yiwei.weng@polyu.edu.hk</p></section><section class="nsec" id="n-honours"><h2 class="cat">Honours &amp; awards</h2><div class="hon-g"><article class="hon noimg award-new"><div class="hon-b"><span class="yr-b">Nov 2026</span><p><b>Semi-Final Winner (Cat. A), Micro Fund Scheme – Entrepreneurship 2026/27 Cohort 1</b>, PolyU.</p></div></article><article class="hon"><div class="hon-img n1"><button class="ph" data-src="assets/img/2026-DC-BestPresentation.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/2026-DC-BestPresentation.jpg" alt=""></button></div><div class="hon-b"><span class="yr-b">2026</span><p>My PhD student, Mr. YANG Minxin, recevied the Best Presentation Award at RILEM Digital Concrete 2026</p></div></article><article class="hon noimg"><div class="hon-b"><span class="yr-b">2025, 2026</span><p>Single-year World&#x27;s Top 2% Scientists, Stanford Univerity</p></div></article><article class="hon"><div class="hon-img n1"><button class="ph" data-src="assets/img/20251021-Donation-David.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20251021-Donation-David.jpg" alt=""></button></div><div class="hon-b"><span class="yr-b">2025</span><p>It is great honour to receive the donation from our industry collaborator and outstanding alumni, Ir. Dr. David Kwok. Appreciation on your trust, support and recognition!</p></div></article><article class="hon"><div class="hon-img n1"><button class="ph" data-src="assets/img/20250423_NSFC-RGC-Dusong.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20250423_NSFC-RGC-Dusong.jpg" alt=""></button></div><div class="hon-b"><span class="yr-b">2025</span><p>My PhD student, Mr. DU Song, recevied the Best Presentation Award</p></div></article><article class="hon"><div class="hon-img n1"><button class="ph" data-src="assets/img/2025-06-Most_downloaded_award.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/2025-06-Most_downloaded_award.jpg" alt=""></button></div><div class="hon-b"><span class="yr-b">2025</span><p>Our paper obtained the Highly Downloaded Paper Award</p></div></article><article class="hon"><div class="hon-img n1"><button class="ph" data-src="assets/img/Karen-2024-scholarship.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/Karen-2024-scholarship.jpg" alt=""></button></div><div class="hon-b"><span class="yr-b">2024</span><p>YEUNG Tsz Wan Karen successfully secured Innovation and Technology Scholarship (around HK$ 150,000) &amp; STEM Internship (around HK$ 12,000), 2024 (Academic Advisor &amp; Supervisor)</p></div></article><article class="hon"><div class="hon-img n2"><button class="ph" data-src="assets/img/TengF.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/TengF.jpg" alt=""></button><button class="ph" data-src="assets/img/Cert_SG_2023.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/Cert_SG_2023.jpg" alt=""></button></div><div class="hon-b"><span class="yr-b">2023</span><p>ASTM Best Student Paper Award for the 4th International Conference on 3D Construction Printing, 2023 (Chief Supervisor)</p></div></article></div></section><section class="nsec" id="n-press"><h2 class="cat">Media &amp; press coverage</h2><ul class="press-l"><li><span class="py">2026</span><div><p class="pt"><a href="https://www.youtube.com/watch?v=st7SlQrm2nc&amp;t=1004s" target="_blank" rel="noopener">狮子山下的年轻人 (Young Blood Under Lion Rock) ↗</a></p><p class="ps">Hunan TV International</p></div></li><li><span class="py">2024</span><div><p class="pt">机器人控制系统同步实现混凝土3D打印和钢筋集成</p><p class="ps">3D打印技术参考</p></div></li><li><span class="py">2023</span><div><p class="pt"><a href="https://youtu.be/ukh6SC1mLHU" target="_blank" rel="noopener">香港理工开发出能放置钢筋结构的建筑3D打印平台 ↗</a></p><p class="ps">3D打印技术参考</p></div></li><li><span class="py">2022</span><div><p class="pt"><a href="https://www.straitstimes.com/life/home-design/5-bright-ideas-for-sustainable-urban-growth" target="_blank" rel="noopener">5 bright ideas for sustainable urban growth ↗</a></p><p class="ps">The Starits Times</p></div></li><li><span class="py">2019</span><div><p class="pt"><a href="https://www.straitstimes.com/singapore/ntu-team-creates-worlds-first-3d-printed-bathrooms" target="_blank" rel="noopener">Researchers 3D Print Prefabricated Concrete Bathroom Unit ↗</a></p><p class="ps">The Starits Times, News Atlas, 3D Printing.com, Malaymail, Global Construction Review, The Business Times, Building &amp; Construction Authority Singapore</p></div></li><li><span class="py">2018</span><div><p class="pt"><a href="https://3dprint.com/224111/cementitious-materials-research/" target="_blank" rel="noopener">Researchers Develop Novel Mixture of Fiber Reinforced Cementitious Composite Material for 3D Printing ↗</a></p><p class="ps">3D PRINT.COM, ScienceDaily</p></div></li><li><span class="py">2018</span><div><p class="pt"><a href="https://3dprint.com/223728/mobile-robot-3d-print-construction/" target="_blank" rel="noopener">NTU Singapore Researchers Develop Mobile 3D Printing Concrete Collaborative Robots ↗</a></p><p class="ps">3D PRINT.COM</p></div></li><li><span class="py">2018</span><div><p class="pt"><a href="https://www.theengineer.co.uk/content/news/robots-work-together-to-build-3d-printed-concrete-structure" target="_blank" rel="noopener">Robots work together to build 3D-printed concrete structure ↗</a></p><p class="ps">The Engineer</p></div></li><li><span class="py">2018</span><div><p class="pt"><a href="https://clearpathrobotics.com/blog/2018/12/ridgeback-takes-3d-printing-to-the-next-level/" target="_blank" rel="noopener">Ridgeback Takes 3D Printing to the Next Level ↗</a></p><p class="ps">Clearpath Robotics</p></div></li><li><span class="py">2016</span><div><p class="pt"><a href="#" data-doc="straits2016">New $42m centre eyes 3D printing of rooms by robots</a></p><p class="ps">The Straits Times</p></div></li></ul></section><section class="nsec" id="n-act"><h2 class="cat">Activities</h2><nav class="chips yrs"><a class="chip on" href="#" data-y="all">All <span>60</span></a><a class="chip" href="#" data-y="2025">2025 <span>11</span></a><a class="chip" href="#" data-y="2024">2024 <span>28</span></a><a class="chip" href="#" data-y="2023">2023 <span>13</span></a><a class="chip" href="#" data-y="2022">2022 <span>8</span></a></nav><h3 class="yr-h" data-y="2025">2025</h3><ol class="tl" data-y="2025"><li class="ev"><span class="ev-d">Sep 27</span><div class="ev-b"><p class="ev-t">Our VR-enabled Human-robot collaboration was demonstrated in Infoday</p><div class="gal n1"><button class="ph" data-src="assets/img/20250927-Infoday.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20250927-Infoday.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Aug 22</span><div class="ev-b"><p class="ev-t">Prof ZHANG Mingzhong from University College London visited our team</p><div class="gal n1"><button class="ph" data-src="assets/img/20250822-ZhangMZ.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20250822-ZhangMZ.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Aug 19</span><div class="ev-b"><p class="ev-t">Prof ZHOU Xiangming from Brunel University London visited our team</p><div class="gal n1"><button class="ph" data-src="assets/img/20250819-ZhouXM.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20250819-ZhouXM.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Aug 5</span><div class="ev-b"><p class="ev-t">Prof JANG Sejun from Kunsan National University visited our team</p><div class="gal n1"><button class="ph" data-src="assets/img/20250805-JangSejun.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20250805-JangSejun.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Jun 13</span><div class="ev-b"><p class="ev-t">Our team visited Prof Nicolas Roussel&#x27;s team under the support of France-Hong Kong Joint Fund</p><div class="gal n1"><button class="ph" data-src="assets/img/202506130-Roussel-visit.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/202506130-Roussel-visit.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Jun 10</span><div class="ev-b"><p class="ev-t">Our team visited Prof Viktor Mechtcherine&#x27;s team under the support of Germany-Hong Kong Joint Fund</p><div class="gal n1"><button class="ph" data-src="assets/img/20250610-Viktor-Visit.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20250610-Viktor-Visit.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">May 19</span><div class="ev-b"><p class="ev-t">A visit to the Department of Built and Enironment, NUS. We gratefully acknowledge the support of the K. C. Wong Education Foundation</p><div class="gal n1"><button class="ph" data-src="assets/img/20250519-NUS-DBE.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20250519-NUS-DBE.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">May 16</span><div class="ev-b"><p class="ev-t">A visit to Nanyang Technological University Singapore. We gratefully acknowledge the support of the K. C. Wong Education Foundation</p><div class="gal n1"><button class="ph" data-src="assets/img/20250516-NTU.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20250516-NTU.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">May 14</span><div class="ev-b"><p class="ev-t">A visit to the Institute for Infocomm Research and the Institute of High Performance Computing at A*STAR, Singapore, to discuss how AI could further facilitate the development of digital construction and smart cities. Thanks to the hosts, Dr. CHEN Zhenghua and Dr. TANG Chao. We gratefully acknowledge the support of the K. C. Wong Education Foundation</p><div class="gal n1"><button class="ph" data-src="assets/img/20250514-Astar-visit.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20250514-Astar-visit.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Jan 17</span><div class="ev-b"><p class="ev-t">Yearly Team Gathering before Chinese New Year</p><div class="gal n1"><button class="ph" data-src="assets/img/Team-gather-Jan-17-2025.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/Team-gather-Jan-17-2025.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Jan 16</span><div class="ev-b"><p class="ev-t">Visitors from CIC visited our team and the lab</p></div></li></ol><h3 class="yr-h" data-y="2024">2024</h3><ol class="tl" data-y="2024"><li class="ev"><span class="ev-d">Dec 13</span><div class="ev-b"><p class="ev-t">Research sharing on &quot;Multi-material printing in 3D Concrete Printing&quot;, invited by Prof YANG Zhenjun at Wuhan University</p><div class="gal n1"><button class="ph" data-src="assets/img/Wuhan-sharing-2024-12.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/Wuhan-sharing-2024-12.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Nov 13–15</span><div class="ev-b"><p class="ev-t">Prof Vikotr MECHTCHERINE from TU Dresden visited our team</p><div class="gal n1"><button class="ph" data-src="assets/img/Prof-Viktor-Visit-2024.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/Prof-Viktor-Visit-2024.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Oct 23</span><div class="ev-b"><p class="ev-t">Prof LIU Dikai from University Technology of Sydney visited our department and our team</p><div class="gal n1"><button class="ph" data-src="assets/img/LiuDiKai-UTS.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/LiuDiKai-UTS.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Oct 19</span><div class="ev-b"><p class="ev-t">PolyU InnoTech Open Day: We demonstrated the AGV for automated construction</p></div></li><li class="ev"><span class="ev-d">Oct 12</span><div class="ev-b"><p class="ev-t">Info Day: Our team demonstrated the AGV for automated construction</p><div class="gal n1"><button class="ph" data-src="assets/img/2024-10-12.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/2024-10-12.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Oct 3</span><div class="ev-b"><p class="ev-t">Visitors from Architectural Services Department (ArchSD)</p></div></li><li class="ev"><span class="ev-d">Sep 26</span><div class="ev-b"><p class="ev-t">Our first teamwork: Meter-scale spiral vase,thank all my team members&#x27; contributions!</p><div class="gal n1"><button class="ph" data-src="assets/img/Teamwork-spire-vase.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/Teamwork-spire-vase.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Sep 9–11</span><div class="ev-b"><p class="ev-t">Two days visit at TU Dresden, Germnany</p><div class="ev-more">Our team presented our recent work on Generative AI for Construction Material Design and our works in 3D concrete printing in the past few years. Also, we visited the construction materials lab at TUD, which is a fantastic lab for material research! Thank Prof Mechtcherine, Marco, Shravan, Cesare, Ameer, Jitong, Dmitrii, and the team so much for the kind host and arrangement! Also thank DAAD and RGC provide fund to support the research activities!</div><div class="gal n1"><button class="ph" data-src="assets/img/dresden-2024-09-12.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/dresden-2024-09-12.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Sep 4–6</span><div class="ev-b"><p class="ev-t">Digital Concrete 2024, TU Munich, Germnany</p><div class="ev-more">Our team attended the 4th RILEM International Conference on Concrete and Digital Fabrication. Two works from our team were presented. 1. Multi-material printing by combining brittle and ductile materials for functional structures. Full paper is at https://doi.org/10.1016/j.cemconcomp.2024.105657 2. Fexural performance prediction considering size effect in 3D concrete printing. Conference paper can be accessed at 10.24355/dbbs.084-202408190634-0.</div><div class="gal n1"><button class="ph" data-src="assets/img/DC-2024.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/DC-2024.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Aug 26</span><div class="ev-b"><p class="ev-t">BRE orientation</p></div></li><li class="ev"><span class="ev-d">Aug 15</span><div class="ev-b"><p class="ev-t">Kick-off meeting of Asian Concrete Federation - 3D Concrete Printing Technical Committee, Mongolia</p><div class="gal n1"><button class="ph" data-src="assets/img/ACF-2024-TC.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/ACF-2024-TC.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Aug 8</span><div class="ev-b"><p class="ev-t">Visitors from University of Science Technology Beijing visited our lab</p></div></li><li class="ev"><span class="ev-d">Aug 7</span><div class="ev-b"><p class="ev-t">Visitors from Tongji University visited our lab</p></div></li><li class="ev"><span class="ev-d">Aug 6</span><div class="ev-b"><p class="ev-t">Kaicheng made the presentation at The 30th International Conference on Computational &amp; Experimental Engineering and Sciences (ICCES2024)</p><div class="gal n1"><button class="ph" data-src="assets/img/Ruan_KC_Presentation_Singapore.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/Ruan_KC_Presentation_Singapore.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Aug 2–7</span><div class="ev-b"><p class="ev-t">Training service for the government authority</p></div></li><li class="ev"><span class="ev-d">Jul 23&amp;25</span><div class="ev-b"><p class="ev-t">PolyU Summer Institute</p></div></li><li class="ev"><span class="ev-d">Jul 12</span><div class="ev-b"><p class="ev-t">Visitors from South China University of Technology (Civil Department) visited our lab</p></div></li><li class="ev"><span class="ev-d">Jul 10</span><div class="ev-b"><p class="ev-t">Visitors from South China University of Technology (Construction Management Department) visited our lab</p></div></li><li class="ev"><span class="ev-d">Jul 3</span><div class="ev-b"><p class="ev-t">One-day University Students of PolyU BRE</p></div></li><li class="ev"><span class="ev-d">Jun 12</span><div class="ev-b"><p class="ev-t">Congratulations to YEUNG Tsz Wan Karen for successfully securing Innovation and Technology Scholarship 2024!</p><div class="gal n1"><button class="ph" data-src="assets/img/Karen-2024-scholarship.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/Karen-2024-scholarship.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">May 30</span><div class="ev-b"><p class="ev-t">Congratulations to YEUNG Tsz Wan Karen for successfully securing STEM Internship funded by ITC to work with our team!</p></div></li><li class="ev"><span class="ev-d">May 27</span><div class="ev-b"><p class="ev-t">Prof Mark Hastak from Purdue University visited our team</p></div></li><li class="ev"><span class="ev-d">Apr 26</span><div class="ev-b"><p class="ev-t">Merve, the PhD student from OtH Regensburg (Germany), visited our team</p></div></li><li class="ev"><span class="ev-d">Apr 11</span><div class="ev-b"><p class="ev-t">We have the first run of a 3D printing-related curriculum this semester. Attached is a final structure designed and printed by our students combining 3D printing, architecture design, and topology optimization. Very impressive to see our students&#x27; creativity!</p></div></li></ol><h3 class="yr-h" data-y="2023">2023</h3><ol class="tl" data-y="2023"><li class="ev"><span class="ev-d">Jun 5</span><div class="ev-b"><p class="ev-t">Congratulations to ZHOU Yixuan for successfully securing STEM Internship funded by ITC to work with our team!</p></div></li></ol><h3 class="yr-h" data-y="2024">2024</h3><ol class="tl" data-y="2024"><li class="ev"><span class="ev-d">Apr 7</span><div class="ev-b"><p class="ev-t">Farewell Gathering! Congratulations to Junhong on his upcoming appointment as Associate Professor at Southwest Jiaotong University. Well deserved！All the best with your future endeavours!</p></div></li><li class="ev"><span class="ev-d">Mar 29</span><div class="ev-b"><p class="ev-t">Our research work is covered by local media (3D打印技术参考, AMReference)</p></div></li><li class="ev"><span class="ev-d">Mar 6</span><div class="ev-b"><p class="ev-t">YU Jie presented his research work at the departmental sharing session</p></div></li><li class="ev"><span class="ev-d">Feb 22</span><div class="ev-b"><p class="ev-t">Yufei,the PhD student in the research team of Prof WANG Xiangyu at Curtin University, visited our team, and shared his inspiring research work</p></div></li></ol><h3 class="yr-h" data-y="2023">2023</h3><ol class="tl" data-y="2023"><li class="ev"><span class="ev-d">Oct 21</span><div class="ev-b"><p class="ev-t">PolyU Information Day</p></div></li><li class="ev"><span class="ev-d">Sep 16</span><div class="ev-b"><p class="ev-t">Half-day University Student at BRE of PolyU</p><div class="gal n2"><button class="ph" data-src="assets/img/20230916-1.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20230916-1.jpg" alt=""></button><button class="ph" data-src="assets/img/20230916-2.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20230916-2.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Sep 8</span><div class="ev-b"><p class="ev-t">Team Gathering</p><div class="gal n1"><button class="ph" data-src="assets/img/20230908.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20230908.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Aug 25</span><div class="ev-b"><p class="ev-t">BRE Orientation 2023</p><div class="gal n2"><button class="ph" data-src="assets/img/20230825_1.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20230825_1.jpg" alt=""></button><button class="ph" data-src="assets/img/20230825_2.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20230825_2.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Jul 25</span><div class="ev-b"><p class="ev-t">PolyU Residential Summer Camp</p></div></li><li class="ev"><span class="ev-d">Jun 20</span><div class="ev-b"><p class="ev-t">Research Sharing Session, Speakers: Dr. TAO Yaxin (Ghent University), Dr. BONG Shin Hau (NUS), Dr. YU Shiwei (PolyU), Mr. Gao yangyunzhi (NUS)</p><div class="gal n2"><button class="ph" data-src="assets/img/20230620_1.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20230620_1.jpg" alt=""></button><button class="ph" data-src="assets/img/20230620_2.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20230620_2.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Jun 19</span><div class="ev-b"><p class="ev-t">Gammon Construction Limited visit</p><div class="gal n2"><button class="ph" data-src="assets/img/20230619_1.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20230619_1.jpg" alt=""></button><button class="ph" data-src="assets/img/20230619_2.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20230619_2.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">May 20</span><div class="ev-b"><p class="ev-t">PolyU JUPAS Consultation Day 2023</p><div class="gal n2"><button class="ph" data-src="assets/img/20230520_2.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20230520_2.jpg" alt=""></button><button class="ph" data-src="assets/img/20230520_1.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20230520_1.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Apr 13</span><div class="ev-b"><p class="ev-t">PolyU Taster Programme 2023 - Promotion of BRE Scheme Programme</p></div></li><li class="ev"><span class="ev-d">Mar 14</span><div class="ev-b"><p class="ev-t">Visit by Prof. Abdol CHINI, Prof. Roger FLANAGAN, Faclty Dean Prof. Xiangdong LI, and Prof. Charles WONG</p><div class="gal n2"><button class="ph" data-src="assets/img/20230314_1.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20230314_1.jpg" alt=""></button><button class="ph" data-src="assets/img/20230314_2.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20230314_2.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Feb 3</span><div class="ev-b"><p class="ev-t">President and Vice President Visit (Prof TENG Jin-Guang and Prof Ben YOUNG)</p><div class="gal n1"><button class="ph" data-src="assets/img/20230203_3D_printing.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20230203_3D_printing.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Jan 11</span><div class="ev-b"><p class="ev-t">BRE Class 1967 - 55th Graduation Anniversary Reunion and Visit</p><div class="gal n1"><button class="ph" data-src="assets/img/20230111.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20230111.jpg" alt=""></button></div></div></li></ol><h3 class="yr-h" data-y="2022">2022</h3><ol class="tl" data-y="2022"><li class="ev"><span class="ev-d">Dec 13–17</span><div class="ev-b"><p class="ev-t">CIC Construction Innovation Expo 2022</p><div class="gal n2"><button class="ph" data-src="assets/img/20221213_1.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20221213_1.jpg" alt=""></button><button class="ph" data-src="assets/img/20221213_2.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20221213_2.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Dec 12</span><div class="ev-b"><p class="ev-t">Visiting of researchers from CityU Hong Kong</p><div class="gal n1"><button class="ph" data-src="assets/img/20221212.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20221212.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Nov 25</span><div class="ev-b"><p class="ev-t">Team Gathering</p><div class="gal n1"><button class="ph" data-src="assets/img/20221125.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20221125.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Nov 12</span><div class="ev-b"><p class="ev-t">Visiting of secondary school students</p><div class="gal n3"><button class="ph" data-src="assets/img/20221112_1.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20221112_1.jpg" alt=""></button><button class="ph" data-src="assets/img/20221112_2.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20221112_2.jpg" alt=""></button><button class="ph" data-src="assets/img/20221112_3.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20221112_3.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Nov 8–18</span><div class="ev-b"><p class="ev-t">Training Course to local senior construction professionals</p><div class="ev-more">A one-day executive training programme showcasing PolyU Department of Building &amp; Real Estate's academic experts in Construction innovation and Digitalisation to a group of senior construction professionals from the public sector. The visitors were taken on the innovative tour to the CAVE，Model Tower Centre and 3D Concrete Printing. For more information, please see the <a href="https://lnkd.in/gYEKRxaT" rel="noopener" target="_blank"> Visit Recording Video</a>. <p> </p></div><div class="vids n1"><video src="assets/video/HK_Training_M3_D_B.mp4" controls preload="metadata" playsinline></video></div></div></li><li class="ev"><span class="ev-d">Oct 8</span><div class="ev-b"><p class="ev-t">PolyU Information Day</p><div class="gal n1"><button class="ph" data-src="assets/img/20221008.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20221008.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Aug 18</span><div class="ev-b"><p class="ev-t">PolyU Summer Programme</p><div class="gal n2"><button class="ph" data-src="assets/img/20220818_1.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20220818_1.jpg" alt=""></button><button class="ph" data-src="assets/img/20220818_2.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20220818_2.jpg" alt=""></button></div></div></li><li class="ev"><span class="ev-d">Aug 13</span><div class="ev-b"><p class="ev-t">FCE Alumni Reunion Day</p><div class="ev-more">For more information, please see the <a href="https://www.polyu.edu.hk/bre/news-and-events/events/past-event/2022/fce-alumni-reunion-day-2022/" rel="noopener" target="_blank"> link</a>.</div><div class="gal n1"><button class="ph" data-src="assets/img/20220813.jpg" aria-label="Enlarge image"><img loading="lazy" src="assets/img/20220813.jpg" alt=""></button></div></div></li></ol></section></div></div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <h4>Contact</h4>
+        <p>Prof. Yiwei WENG<br>Department of Construction Management and Intelligence<br>The Hong Kong Polytechnic University, Hung Hom, Kowloon, Hong Kong SAR</p>
+        <p style="margin-top:10px"><a href="mailto:yiwei.weng@polyu.edu.hk">yiwei.weng@polyu.edu.hk</a> · +852 2766 5802</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="#about">About PI</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#lab">Facilities</a></li>
+          <li><a href="#news">Group News</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Profiles</h4>
+        <ul>
+          <li><a href="https://scholar.google.com.sg/citations?user=4o64KyoAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://orcid.org/0000-0001-5637-1415" target="_blank" rel="noopener">ORCID</a></li>
+          <li><a href="https://www.researchgate.net/profile/Yiwei-Weng" target="_blank" rel="noopener">ResearchGate</a></li>
+          <li><a href="https://hk.linkedin.com/in/yiwei-weng-翁毅伟-5bb7aab1" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/wengyiwei" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© <span id="yr">2026</span> PolyU Digital Construction Group · Prof. Yiwei WENG</p>
+  </div>
+</footer>
+<div class="ov" id="ov" role="dialog" aria-modal="true"><button aria-label="Close" id="ovx">×</button><div class="box" id="ovb"></div></div>
+<script>
+{
+const DOCS={phd:['assets/doc/phd-1.jpg'],postdoc:['assets/doc/postdoc-1.jpg'],straits2016:['assets/doc/straits2016-1.jpg']};
+const V=['home','about','research','publications','team','lab','news'];
+const show=()=>{
+  let h=(location.hash||'#home').slice(1);
+  let target=null;
+  if(!V.includes(h)){const el=document.getElementById(h);target=el;const v=el&&el.closest('.view');h=v?v.id.slice(2):'home';}
+  for(const k of V){const s=document.getElementById('v-'+k); if(s) s.hidden=(k!==h);}
+  for(const a of document.querySelectorAll('#menu a')) a.classList.toggle('on',a.getAttribute('href')==='#'+h);
+  if(target) target.scrollIntoView(); else window.scrollTo(0,0);
+};
+window.addEventListener('hashchange',show); show();
+const ov=document.getElementById('ov'),ovb=document.getElementById('ovb');
+const open=srcs=>{ovb.innerHTML=srcs.map(s=>'<img src="'+s+'" alt="">').join('');ov.classList.add('open');};
+const close=()=>{ov.classList.remove('open');ovb.innerHTML='';};
+document.getElementById('ovx').addEventListener('click',close);
+ov.addEventListener('click',e=>{if(e.target===ov)close();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a');
+  if(a&&a.dataset.doc){e.preventDefault();open(DOCS[a.dataset.doc]||[]);return;}
+  if(a&&a.hasAttribute('data-lb')){e.preventDefault();open([a.getAttribute('href')]);return;}
+  const im=e.target.closest('.prose img');
+  if(im&&!a){open([im.getAttribute('src')]);}
+});
+
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.ph'); if(b){e.preventDefault();open([b.dataset.src]);return;}
+  const c=e.target.closest('.chips a[href^="#"]');
+  if(c&&!c.dataset.y){const t=document.getElementById(c.getAttribute('href').slice(1)); if(t){e.preventDefault(); t.scrollIntoView({behavior:'smooth',block:'start'});} return;}
+  if(c&&c.dataset.y){e.preventDefault();const y=c.dataset.y;
+    for(const x of c.parentNode.querySelectorAll('.chip')) x.classList.toggle('on',x===c);
+    for(const el of document.querySelectorAll('#n-act [data-y]:not(.chip)')) el.hidden=!(y==='all'||el.dataset.y===y);}
+});
+
+/* carousel */
+const tr=document.getElementById('cart');
+if(tr){
+  const sl=[...tr.querySelectorAll('.sl')], dots=document.getElementById('card');
+  dots.innerHTML=sl.map((_,i)=>'<button aria-label="Slide '+(i+1)+'"></button>').join('');
+  const db=[...dots.children];
+  const cur=()=>{let b=0,d=1e9;sl.forEach((s,i)=>{const x=Math.abs(s.offsetLeft-tr.scrollLeft-tr.offsetLeft+ (tr.offsetLeft));const dd=Math.abs(s.offsetLeft-sl[0].offsetLeft-tr.scrollLeft);if(dd<d){d=dd;b=i;}});return b;};
+  const go=i=>{i=(i+sl.length)%sl.length;tr.scrollTo({left:sl[i].offsetLeft-sl[0].offsetLeft,behavior:'smooth'});};
+  const mark=()=>{const c=cur();db.forEach((d,i)=>d.classList.toggle('on',i===c));};
+  tr.addEventListener('scroll',()=>requestAnimationFrame(mark));mark();
+  document.getElementById('carp').addEventListener('click',()=>go(cur()-1));
+  document.getElementById('carn').addEventListener('click',()=>{const c=cur();const end=tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-4;go(end?0:c+1);});
+  db.forEach((d,i)=>d.addEventListener('click',()=>go(i)));
+  tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();document.getElementById('carn').click();}if(e.key==='ArrowLeft'){e.preventDefault();go(cur()-1);}});
+  let hold=false;tr.addEventListener('pointerenter',()=>hold=true);tr.addEventListener('pointerleave',()=>hold=false);
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(()=>{if(!hold&&!document.getElementById('v-home').hidden&&!document.hidden)document.getElementById('carn').click();},4500);
+}
+/* publication search */
+const pv=document.querySelector('.prose-publications');
+if(pv){
+  const box=document.createElement('div');box.className='pubsearch';
+  box.innerHTML='<input id="pq" type="search" placeholder="Search publications by title, author, journal or year" aria-label="Search publications"><span id="pc"></span>';
+  pv.prepend(box);
+  const items=[...pv.querySelectorAll('li')];
+  const pc=document.getElementById('pc');
+  pc.textContent=items.length+' entries';
+  document.getElementById('pq').addEventListener('input',e=>{
+    const q=e.target.value.trim().toLowerCase();let n=0;
+    for(const li of items){const m=!q||li.textContent.toLowerCase().includes(q);li.style.display=m?'':'none';if(m)n++;}
+    pc.textContent=q?n+' of '+items.length+' match':items.length+' entries';
+  });
+}
+document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
